@@ -1,0 +1,3309 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-sport-001
+  gd: Tha baidhsagal agam.
+  en: I have a bicycle.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: baidhsagal
+      itemId: lex:baidhsagal
+    - text: agam
+      itemId: form:aig.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-002
+  gd: Tha cothrom agad.
+  en: You have a chance.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: cothrom
+      itemId: lex:cothrom
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-003
+  gd: Tha ball agad.
+  en: You have a ball.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ball
+      itemId: lex:ball
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-004
+  gd: Tha baidhsagal aige.
+  en: He has a bicycle.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: baidhsagal
+      itemId: lex:baidhsagal
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-005
+  gd: Tha cothrom aice.
+  en: She has a chance.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: cothrom
+      itemId: lex:cothrom
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-006
+  gd: Tha caman aice.
+  en: She has a shinty stick.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: caman
+      itemId: lex:caman
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-007
+  gd: Tha sgioba làidir agaibh.
+  en: You have a strong team.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: làidir
+      itemId: lex:laidir
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-008
+  gd: Tha cothrom agaibh.
+  en: You have a chance.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: cothrom
+      itemId: lex:cothrom
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-009
+  gd: Tha sgioba math aca.
+  en: They have a good team.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: math
+      itemId: lex:math
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-010
+  gd: Tha ball aca.
+  en: They have a ball.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ball
+      itemId: lex:ball
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:sport
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-011
+  gd: Bhuannaich iad orm.
+  en: They beat me.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: iad
+      itemId: lex:iad
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-012
+  gd: Thug iad ionnsaigh orm.
+  en: They attacked me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-013
+  gd: Bhuannaich mi ort.
+  en: I beat you.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: mi
+      itemId: lex:mi
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-014
+  gd: Thug sinn ionnsaigh ort.
+  en: We attacked you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-015
+  gd: Bhuannaich sinn air.
+  en: We beat him.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-016
+  gd: Thug an sgioba ionnsaigh air.
+  en: The team attacked him.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-017
+  gd: Bhuannaich i oirre.
+  en: She beat her.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: i
+      itemId: lex:i
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-018
+  gd: Thug iad ionnsaigh oirre.
+  en: They attacked her.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-019
+  gd: Bhuannaich iad oirnn.
+  en: They beat us.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: iad
+      itemId: lex:iad
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-020
+  gd: Thug an sgioba ionnsaigh oirnn.
+  en: The team attacked us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-021
+  gd: Bhuannaich sinn oirbh.
+  en: We beat you.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-022
+  gd: Thug sinn ionnsaigh oirbh.
+  en: We attacked you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-023
+  gd: Bhuannaich sinn orra.
+  en: We beat them.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-024
+  gd: Thug sinn ionnsaigh orra.
+  en: We attacked them.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:sport
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-025
+  gd: Is e cluicheadair a th' annam.
+  en: I am a player.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadair
+      itemId: lex:cluicheadair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-026
+  gd: Is e coidse a th' annam.
+  en: I am a coach.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coidse
+      itemId: lex:coidse
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-027
+  gd: Is e cluicheadair math a th' annad.
+  en: You are a good player.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadair
+      itemId: lex:cluicheadair
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-028
+  gd: Is e britheamh a th' annad.
+  en: You are a referee.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: britheamh
+      itemId: lex:britheamh
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-029
+  gd: Is e cluicheadair làidir a th' innte.
+  en: She is a strong player.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadair
+      itemId: lex:cluicheadair
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-030
+  gd: Is e coidse math a th' innte.
+  en: She is a good coach.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coidse
+      itemId: lex:coidse
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-031
+  gd: Is e sgioba làidir a th' annainn.
+  en: We are a strong team.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-032
+  gd: Is e cluicheadairean a th' annainn.
+  en: We are players.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadairean
+      itemId: lex:cluicheadair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-033
+  gd: Is e sgioba math a th' annaibh.
+  en: You are a good team.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-034
+  gd: Is e cluicheadairean a th' annaibh.
+  en: You are players.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadairean
+      itemId: lex:cluicheadair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-035
+  gd: Is e sgioba làidir a th' annta.
+  en: They are a strong team.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-036
+  gd: Is e cluicheadairean a th' annta.
+  en: They are players.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cluicheadairean
+      itemId: lex:cluicheadair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:sport
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-037
+  gd: Tha an coidse moiteil asam.
+  en: The coach is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-038
+  gd: Tha an sgioba moiteil asam.
+  en: The team is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-039
+  gd: Tha an coidse moiteil asad.
+  en: The coach is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-040
+  gd: Tha an sgioba moiteil asad.
+  en: The team is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-041
+  gd: Tha an coidse moiteil às.
+  en: The coach is proud of him.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-042
+  gd: Fhuair na cluicheadairean tlachd às.
+  en: The players enjoyed it.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: na
+      itemId: lex:na
+    - text: cluicheadairean
+      itemId: lex:cluicheadair
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-043
+  gd: Tha an coidse moiteil aiste.
+  en: The coach is proud of her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-044
+  gd: Fhuair an sgioba tlachd aiste.
+  en: The team enjoyed it.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-045
+  gd: Tha an coidse moiteil asainn.
+  en: The coach is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-046
+  gd: Tha an luchd-leantainn moiteil asainn.
+  en: The fans are proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-047
+  gd: Tha an coidse moiteil asaibh.
+  en: The coach is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-048
+  gd: Tha an luchd-leantainn moiteil asaibh.
+  en: The fans are proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-049
+  gd: Tha an coidse moiteil asta.
+  en: The coach is proud of them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-050
+  gd: Tha an luchd-leantainn moiteil asta.
+  en: The fans are proud of them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:sport
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-051
+  gd: Fhuair i taic bhuam.
+  en: She got support from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: taic
+      itemId: lex:taic
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-052
+  gd: Fhuair an sgioba ball bhuam.
+  en: The team got a ball from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: ball
+      itemId: lex:ball
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-053
+  gd: Fhuair mi taic bhuat.
+  en: I got support from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: taic
+      itemId: lex:taic
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-054
+  gd: Fhuair mi caman bhuat.
+  en: I got a shinty stick from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: caman
+      itemId: lex:caman
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-055
+  gd: Fhuair mi duais bhuaithe.
+  en: I got a prize from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: duais
+      itemId: lex:duais
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-056
+  gd: Fhuair sinn taic bhuaithe.
+  en: We got support from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: taic
+      itemId: lex:taic
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-057
+  gd: Fhuair mi bonn bhuaipe.
+  en: I got a medal from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: bonn
+      itemId: lex:bonn
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-058
+  gd: Fhuair an sgioba taic bhuaipe.
+  en: The team got support from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sgioba
+      itemId: lex:sgioba
+    - text: taic
+      itemId: lex:taic
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-059
+  gd: Fhuair iad taic bhuainn.
+  en: They got support from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: taic
+      itemId: lex:taic
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-060
+  gd: Fhuair an coidse ball bhuainn.
+  en: The coach got a ball from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: ball
+      itemId: lex:ball
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-061
+  gd: Fhuair sinn taic bhuaibh.
+  en: We got support from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: taic
+      itemId: lex:taic
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-062
+  gd: Fhuair mi baidhsagal bhuaibh.
+  en: I got a bicycle from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: baidhsagal
+      itemId: lex:baidhsagal
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-063
+  gd: Fhuair i bonn bhuapa.
+  en: She got a medal from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: bonn
+      itemId: lex:bonn
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-064
+  gd: Fhuair sinn duais bhuapa.
+  en: We got a prize from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: duais
+      itemId: lex:duais
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:sport
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-065
+  gd: Tha an coidse sgìth dhìom.
+  en: The coach is tired of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-066
+  gd: Rinn an luchd-leantainn fealla-dhà dhìom.
+  en: The fans made fun of me.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-067
+  gd: Tha an coidse sgìth dhìot.
+  en: The coach is tired of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-068
+  gd: Rinn an luchd-leantainn fealla-dhà dhìot.
+  en: The fans made fun of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-069
+  gd: Tha an coidse sgìth dheth.
+  en: The coach is tired of him.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-070
+  gd: Rinn an luchd-leantainn fealla-dhà dheth.
+  en: The fans made fun of him.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-071
+  gd: Tha an coidse sgìth dhith.
+  en: The coach is tired of her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-072
+  gd: Rinn an luchd-leantainn fealla-dhà dhith.
+  en: The fans made fun of her.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-073
+  gd: Tha an coidse sgìth dhinn.
+  en: The coach is tired of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-074
+  gd: Rinn an luchd-leantainn fealla-dhà dhinn.
+  en: The fans made fun of us.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-075
+  gd: Tha an coidse sgìth dhibh.
+  en: The coach is tired of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-076
+  gd: Rinn an luchd-leantainn fealla-dhà dhibh.
+  en: The fans made fun of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-077
+  gd: Bhuannaich cuid dhiubh duaisean.
+  en: Some of them won prizes.
+  altGd: []
+  tokens:
+    - text: Bhuannaich
+      itemId: lex:buannaich
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: duaisean
+      itemId: lex:duais
+    - text: .
+      itemId: null
+  pattern: V-N-de-P-N
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-078
+  gd: Tha an coidse sgìth dhiubh.
+  en: The coach is tired of them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:sport
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-079
+  gd: Thug an coidse taic dhomh.
+  en: The coach gave me support.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: taic
+      itemId: lex:taic
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-080
+  gd: Thilg e am ball dhomh.
+  en: He threw me the ball.
+  altGd: []
+  tokens:
+    - text: Thilg
+      itemId: lex:tilg
+    - text: e
+      itemId: lex:e
+    - text: am
+      itemId: lex:an
+    - text: ball
+      itemId: lex:ball
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-081
+  gd: Thug iad an duais dhut.
+  en: They gave you the prize.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: an
+      itemId: lex:an
+    - text: duais
+      itemId: lex:duais
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-082
+  gd: Thilg mi am ball dhut.
+  en: I threw you the ball.
+  altGd: []
+  tokens:
+    - text: Thilg
+      itemId: lex:tilg
+    - text: mi
+      itemId: lex:mi
+    - text: am
+      itemId: lex:an
+    - text: ball
+      itemId: lex:ball
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-083
+  gd: Thilg mi am ball dha.
+  en: I threw him the ball.
+  altGd: []
+  tokens:
+    - text: Thilg
+      itemId: lex:tilg
+    - text: mi
+      itemId: lex:mi
+    - text: am
+      itemId: lex:an
+    - text: ball
+      itemId: lex:ball
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-084
+  gd: Thug an coidse bonn dha.
+  en: The coach gave him a medal.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: bonn
+      itemId: lex:bonn
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-085
+  gd: Thilg e am ball dhi.
+  en: He threw her the ball.
+  altGd: []
+  tokens:
+    - text: Thilg
+      itemId: lex:tilg
+    - text: e
+      itemId: lex:e
+    - text: am
+      itemId: lex:an
+    - text: ball
+      itemId: lex:ball
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-086
+  gd: Thug iad an duais dhi.
+  en: They gave her the prize.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: an
+      itemId: lex:an
+    - text: duais
+      itemId: lex:duais
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-087
+  gd: Thug an luchd-leantainn taic dhuinn.
+  en: The fans gave us support.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: luchd-leantainn
+      itemId: lex:luchd-leantainn
+    - text: taic
+      itemId: lex:taic
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-088
+  gd: Thug iad a' chuach dhuinn.
+  en: They gave us the cup.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: a'
+      itemId: lex:an
+    - text: chuach
+      itemId: lex:cuach
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-089
+  gd: Thug sinn taic dhuibh.
+  en: We gave you support.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: taic
+      itemId: lex:taic
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-090
+  gd: Thilg iad am ball dhuibh.
+  en: They threw you the ball.
+  altGd: []
+  tokens:
+    - text: Thilg
+      itemId: lex:tilg
+    - text: iad
+      itemId: lex:iad
+    - text: am
+      itemId: lex:an
+    - text: ball
+      itemId: lex:ball
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-091
+  gd: Thug sinn a' chuach dhaibh.
+  en: We gave them the cup.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: a'
+      itemId: lex:an
+    - text: chuach
+      itemId: lex:cuach
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-092
+  gd: Thug an coidse taic dhaibh.
+  en: The coach gave them support.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: taic
+      itemId: lex:taic
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:sport
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-093
+  gd: Is toigh leat iomain.
+  en: You like shinty.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: iomain
+      itemId: lex:iomain
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-094
+  gd: Is fuath leat rugbaidh.
+  en: You hate rugby.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leat
+      itemId: form:le.2sg
+    - text: rugbaidh
+      itemId: lex:rugbaidh
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-095
+  gd: Is toigh leis ball-coise.
+  en: He likes football.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: ball-coise
+      itemId: lex:ball-coise
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-096
+  gd: Is toigh leis goilf.
+  en: He likes golf.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: goilf
+      itemId: lex:goilf
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-097
+  gd: Is fuath leatha rugbaidh.
+  en: She hates rugby.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: rugbaidh
+      itemId: lex:rugbaidh
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-098
+  gd: Is toigh leinn rothaireachd.
+  en: We like cycling.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: rothaireachd
+      itemId: lex:rothaireachd
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-099
+  gd: Bha an coidse toilichte leinn.
+  en: The coach was pleased with us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: toilichte
+      itemId: lex:toilichte
+    - text: leinn
+      itemId: form:le.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-le-P
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-100
+  gd: Is toigh leibh spòrs.
+  en: You like sport.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: spòrs
+      itemId: lex:spors
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-101
+  gd: Bha an coidse toilichte leibh.
+  en: The coach was pleased with you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: toilichte
+      itemId: lex:toilichte
+    - text: leibh
+      itemId: form:le.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-le-P
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-102
+  gd: Is toigh leotha iomain.
+  en: They like shinty.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: iomain
+      itemId: lex:iomain
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-103
+  gd: Bha an coidse toilichte leotha.
+  en: The coach was pleased with them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: toilichte
+      itemId: lex:toilichte
+    - text: leotha
+      itemId: form:le.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-le-P
+  tags:
+    - topic:sport
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-104
+  gd: Bha dragh air a' choidse umam.
+  en: The coach was worried about me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-105
+  gd: Dh'fhaighnich an coidse umam.
+  en: The coach asked after me.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-106
+  gd: Bha dragh air a' choidse umad.
+  en: The coach was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-107
+  gd: Dh'fhaighnich an coidse umad.
+  en: The coach asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-108
+  gd: Bha dragh air a' choidse uime.
+  en: The coach was worried about him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-109
+  gd: Dh'fhaighnich an coidse uime.
+  en: The coach asked after him.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-110
+  gd: Bha dragh air a' choidse uimpe.
+  en: The coach was worried about her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-111
+  gd: Dh'fhaighnich an coidse uimpe.
+  en: The coach asked after her.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-112
+  gd: Bha dragh air a' choidse umainn.
+  en: The coach was worried about us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-113
+  gd: Dh'fhaighnich an coidse umainn.
+  en: The coach asked after us.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-114
+  gd: Bha dragh air a' choidse umaibh.
+  en: The coach was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-115
+  gd: Dh'fhaighnich an coidse umaibh.
+  en: The coach asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-116
+  gd: Bha dragh air a' choidse umpa.
+  en: The coach was worried about them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: choidse
+      itemId: lex:coidse
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-117
+  gd: Dh'fhaighnich an coidse umpa.
+  en: The coach asked after them.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:sport
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-118
+  gd: Chluich i còmhla rium.
+  en: She played with me.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: i
+      itemId: lex:i
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-119
+  gd: Bhruidhinn an coidse rium.
+  en: The coach spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-120
+  gd: Chluich mi còmhla riut.
+  en: I played with you.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-121
+  gd: Bhruidhinn an coidse riut.
+  en: The coach spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-122
+  gd: Chluich mi còmhla ris.
+  en: I played with him.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-123
+  gd: Bhruidhinn an coidse ris.
+  en: The coach spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-124
+  gd: Chluich mi còmhla rithe.
+  en: I played with her.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-125
+  gd: Bhruidhinn an coidse rithe.
+  en: The coach spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-126
+  gd: Chluich iad còmhla ruinn.
+  en: They played with us.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: iad
+      itemId: lex:iad
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-127
+  gd: Bhruidhinn an coidse ruinn.
+  en: The coach spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-128
+  gd: Chluich sinn còmhla ribh.
+  en: We played with you.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-129
+  gd: Bhruidhinn an coidse ribh.
+  en: The coach spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-130
+  gd: Chluich sinn còmhla riutha.
+  en: We played with them.
+  altGd: []
+  tokens:
+    - text: Chluich
+      itemId: lex:cluich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-sport-131
+  gd: Bhruidhinn an coidse riutha.
+  en: The coach spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coidse
+      itemId: lex:coidse
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:sport
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
