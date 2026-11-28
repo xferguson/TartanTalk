@@ -165,7 +165,7 @@
   review: generated
 
 - id: sent:love-more-011
-  gd: "Tha eud air.3sg-m."
+  gd: "Tha eud air."
   en: "He is jealous."
   altGd: []
   tokens:
@@ -542,7 +542,7 @@
   review: generated
 
 - id: sent:love-more-035
-  gd: "Tha gràin agam air.3sg-m."
+  gd: "Tha gràin agam air."
   en: "I hate it."
   altGd: []
   tokens:

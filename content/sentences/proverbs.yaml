@@ -766,7 +766,7 @@
   review: generated
 
 - id: sent:proverbs-042
-  gd: "Cuir crìoch air.3sg-m."
+  gd: "Cuir crìoch air."
   en: "Finish it."
   altGd: []
   tokens:
@@ -1382,7 +1382,7 @@
   review: generated
 
 - id: sent:proverbs-080
-  gd: "Chan eil leigheas air.3sg-m."
+  gd: "Chan eil leigheas air."
   en: "There is no cure for it."
   altGd: []
   tokens:

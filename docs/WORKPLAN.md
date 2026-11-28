@@ -457,7 +457,7 @@ Domain tasks are pure TypeScript with unit tests and no UI. Data tasks are YAML 
 
 **Every preposition form has sentences in every topic.** A learner who picks a topic and a preposition is often taught forms that have no sentence on that topic, so the form only appears as a bare word. In November 2026, 1,197 of the 1,330 topic × form cells (19 topics × 70 pronominal forms) had no on-topic sentence, and `bho` and `mu` had none at all. Target: at least 2 on-topic sentences for every topic × form, so the session's 2 sentences per new word can always be met. Built only from existing vocabulary, `review: generated`. Off-topic sentences are never used to fill a gap (the user's call): add sentences, don't change the filter. Add `npm run coverage`, a report of the cells below target, and a helper that links the tokens of drafted sentences. Ship in waves of a few topics per PR, starting with love and languages.
 
-- **Owns:** `content/sentences/prep-*.yaml`, `content/SOURCES.md` (sentences note), `src/content/generated/sentences.json`, `scripts/sentence-coverage.ts`, `scripts/link-sentences.ts`, `tests/unit/scripts/**`, `package.json` (scripts only), `docs/WORKPLAN.md` (this row)
+- **Owns:** `content/sentences/prep-*.yaml`, `content/sentences/*.yaml` (fixes to leaked `air.3sg-m` text only, found in wave 2), `content/SOURCES.md` (sentences note), `src/content/generated/sentences.json`, `scripts/sentence-coverage.ts`, `scripts/link-sentences.ts`, `tests/unit/scripts/**`, `tests/unit/content/sentenceText.test.ts`, `package.json` (scripts only), `docs/WORKPLAN.md` (this row)
 
 - **Depends on:** W-CONTENT-50
 

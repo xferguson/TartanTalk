@@ -68,7 +68,7 @@
   review: generated
 
 - id: sent:clothing-005
-  gd: "Tha triubhas tartain air.3sg-m."
+  gd: "Tha triubhas tartain air."
   en: "He is wearing tartan trews."
   altGd: []
   tokens:
@@ -662,7 +662,7 @@
   review: generated
 
 - id: sent:clothing-041
-  gd: "Dè a' phrìs a th' air.3sg-m?"
+  gd: "Dè a' phrìs a th' air?"
   en: "What is the price of it?"
   altGd: []
   tokens:
