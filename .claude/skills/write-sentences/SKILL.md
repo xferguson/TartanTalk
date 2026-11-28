@@ -43,12 +43,14 @@ The linker stops on any word it can't link or could link two ways. Fix each one:
 ## 5. Audit the links (always, before committing)
 The linker's rules can be wrong. List each ambiguous spelling with the word after it, and read every line:
 ```sh
-node -e '
+TOPIC=<topic-id> node - <<'JS'
 const s=require("./src/content/generated/sentences.json");const c={};
-for(const x of s){if(!x.id.startsWith("sent:prep-<topic-id>"))continue;x.tokens.forEach((t,i)=>{
+for(const x of s){if(!x.id.startsWith("sent:prep-"+process.env.TOPIC))continue;x.tokens.forEach((t,i)=>{
 if(["air","ann","anns","às","leis","ris","do","aig","a","a'"].includes(t.text.toLowerCase())){
-const k=t.text+" "+t.itemId+" before "+(x.tokens[i+1]?.text);c[k]=(c[k]||0)+1}})}console.log(c)'
+const k=t.text+" "+t.itemId+" before "+(x.tokens[i+1]?.text);c[k]=(c[k]||0)+1}})}console.log(c)
+JS
 ```
+Use a heredoc, as here: inside `node -e '…'` the `a'` ends the shell quote.
 A bare preposition (`lex:air`) should come before an article, noun or possessive. A form (`form:air.3sg-m`) should end its phrase, or come before a pronoun or another form. Then rerun `npm run coverage -- --topic <topic-id>` and expect 0 cells below target.
 
 ## 6. Known traps
@@ -56,6 +58,7 @@ A bare preposition (`lex:air`) should come before an article, noun or possessive
 - **`air a` + noun** (`air a seanmhair`): `a` is both "her/his" and a particle, so write `air{lex:air}`.
 - **Existing sentences mislink** `ris` and `leis` as bare prepositions. Do not copy them.
 - **Text must match tokens:** `tests/unit/content/sentenceText.test.ts` fails if `gd` contains link syntax or differs from its tokens. Never hand-edit `gd` without the tokens.
+- **`fàilte`** links to `lex:phrase-failte` (the greeting "Welcome"), because the lexicon has no separate noun. That is expected for `cuir fàilte air`.
 - **Bundle size:** content is in the main chunk. If `npm run build` reports an asset over the Workbox limit (8 MiB in `vite.config.ts`), stop and raise it with the user. Do not just raise the limit again.
 
 ## 7. Ship
