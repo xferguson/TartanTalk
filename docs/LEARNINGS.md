@@ -628,7 +628,7 @@ _Tartan Dictionary data has an NC-ND upstream and no stated licence._
 
 - **Proposal (tally 5):** a skill, `.claude/skills/write-sentences/SKILL.md`, for any sentence batch. Steps: run `npm run coverage -- --topic <id>` for the gaps; draft `gd | en` lines in the scratchpad, using the per-preposition constructions in `content/SOURCES.md`; run `npm run link-sentences -- <draft>` and resolve each reported word with an override or a rewrite (never `{-}` for a real word); `npm run content`; then audit every ambiguous spelling (`air`, `ann`, `às`, `leis`, `ris`, `do`, `a'`) against the word that follows it, using a one-line script the skill provides. It would also list the known traps: `is toigh leis` + noun, `air a` + noun, duplicate `gd` across files, and the precache limit. Expected effect: each wave starts at the right step, and the audit stops being something remembered only after a bug.
 
-- **Status:** proposal pending user
+- **Status:** adopted (user approved; `.claude/skills/write-sentences/SKILL.md`)
 
 ### content-prs-regenerate-json
 
