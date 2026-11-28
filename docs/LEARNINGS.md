@@ -341,11 +341,11 @@ _The content is bundled into the main JS chunk, so every word adds to first load
 
 - **Tally:** 1
 
-- **Seen in:** #80
+- **Seen in:** #80, #91
 
 - **Detail:** Growing the content to 1,387 lexemes and 1,156 sentences took the main chunk from 595 kB to 1.63 MB (238 kB gzip). `src/content/index.ts` loads all generated JSON eagerly.
 
-- **Resolution:** Fine for now. If content keeps growing, load each topic's items lazily or ship compact JSON.
+- **Resolution:** Fine for now. If content keeps growing, load each topic's items lazily or ship compact JSON. **#91:** the main chunk reached 2.12 MB in W-PREP-COVERAGE wave 3, over Workbox's 2 MiB precache default, so `vite build` failed. Silently, the chunk would have dropped out of the offline precache. The limit is now 8 MiB (`vite.config.ts`). Full sentence coverage is projected at about 3.5 MB; lazy per-topic loading is the next step if it grows past that.
 
 - **Status:** open
 
@@ -618,15 +618,17 @@ _Tartan Dictionary data has an NC-ND upstream and no stated licence._
 ### sentences-from-generator-script
 - **Type:** efficiency
 
-- **Tally:** 2
+- **Tally:** 5
 
-- **Seen in:** #36, #80, #87, #89
+- **Seen in:** #36, #80, #87, #89, #92
 
 - **Detail:** Hand-writing token lists for 48 sentences is error-prone. A throwaway script that takes plain Gaelic text, looks each word up in the lexeme and form YAML by surface form, and fails on any word that is missing or ambiguous (for example `air`, `ann`, which are both a lexeme and a 3sg-m form) caught every link problem before `npm run content` ran.
 
 - **Resolution:** For future sentence batches, keep the script outside the repo (scratchpad), use `word|id` overrides for ambiguous surface forms, and map lenited forms to their base lexeme explicitly. A corpus lookup was not possible in this session, so every sentence is `review: generated`. **Update (#87):** the third rewrite of this throwaway script led to committing it as `npm run link-sentences` (`scripts/link-sentences.ts`, tested). It learns links from existing sentences, removes lenition and t-/h-/n- prefixes, and takes `word{id}` overrides. Use it rather than writing another. `npm run coverage` shows which topic × form cells still need sentences.
 
-- **Status:** open
+- **Proposal (tally 5):** a skill, `.claude/skills/write-sentences/SKILL.md`, for any sentence batch. Steps: run `npm run coverage -- --topic <id>` for the gaps; draft `gd | en` lines in the scratchpad, using the per-preposition constructions in `content/SOURCES.md`; run `npm run link-sentences -- <draft>` and resolve each reported word with an override or a rewrite (never `{-}` for a real word); `npm run content`; then audit every ambiguous spelling (`air`, `ann`, `às`, `leis`, `ris`, `do`, `a'`) against the word that follows it, using a one-line script the skill provides. It would also list the known traps: `is toigh leis` + noun, `air a` + noun, duplicate `gd` across files, and the precache limit. Expected effect: each wave starts at the right step, and the audit stops being something remembered only after a bug.
+
+- **Status:** proposal pending user
 
 ### content-prs-regenerate-json
 
@@ -634,7 +636,7 @@ _Content PRs must commit the regenerated `src/content/generated/`._
 
 - **Type:** mistake
 
-- **Seen in:** #29, #80, #87, #89 (regenerated in the same PR, so CI passed first time)
+- **Seen in:** #29, #80, #87, #89, #92 (regenerated in the same PR, so CI passed first time)
 
 - **Detail:** CI runs `npm run content` and fails if `src/content/generated` differs. A data-only PR (W1-I) added tartans without regenerating, so CI went red. That folder is outside a data task's Owns paths.
 
