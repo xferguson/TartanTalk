@@ -1,0 +1,3359 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-farm-animals-001
+  gd: Tha tuathanas agad.
+  en: You have a farm.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: tuathanas
+      itemId: lex:tuathanas
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-002
+  gd: Tha cù-chaorach agad.
+  en: You have a sheepdog.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: cù-chaorach
+      itemId: lex:cu-chaorach
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-003
+  gd: Tha bò aige.
+  en: He has a cow.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: bò
+      itemId: lex:bo
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-004
+  gd: Tha tarbh aige.
+  en: He has a bull.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-005
+  gd: Tha caoraich aice.
+  en: She has sheep.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: caoraich
+      itemId: lex:caora
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-006
+  gd: Tha pònaidh aice.
+  en: She has a pony.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: pònaidh
+      itemId: lex:ponaidh
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-007
+  gd: Tha muc agaibh.
+  en: You have a pig.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: muc
+      itemId: lex:muc
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-008
+  gd: Tha cearcan agaibh.
+  en: You have hens.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: cearcan
+      itemId: lex:cearc
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-009
+  gd: Tha crodh aca.
+  en: They have cattle.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: crodh
+      itemId: lex:crodh
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-010
+  gd: Tha tuathanas mòr aca.
+  en: They have a big farm.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: tuathanas
+      itemId: lex:tuathanas
+    - text: mòr
+      itemId: lex:mor
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:farm-animals
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-011
+  gd: Thug an tarbh ionnsaigh orm.
+  en: The bull attacked me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-012
+  gd: Chuir an tarbh eagal orm.
+  en: The bull frightened me.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: eagal
+      itemId: lex:eagal
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-013
+  gd: Thug an tarbh ionnsaigh ort.
+  en: The bull attacked you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-014
+  gd: Chuir an cù eagal ort.
+  en: The dog frightened you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: eagal
+      itemId: lex:eagal
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-015
+  gd: Thug an tarbh ionnsaigh air.
+  en: The bull attacked him.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-016
+  gd: Chuir an tarbh eagal air.
+  en: The bull frightened him.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: eagal
+      itemId: lex:eagal
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-017
+  gd: Thug an tarbh ionnsaigh oirre.
+  en: The bull attacked her.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-018
+  gd: Chuir an cù eagal oirre.
+  en: The dog frightened her.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-019
+  gd: Thug an tarbh ionnsaigh oirnn.
+  en: The bull attacked us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-020
+  gd: Chuir an tarbh eagal oirnn.
+  en: The bull frightened us.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-021
+  gd: Thug an tarbh ionnsaigh oirbh.
+  en: The bull attacked you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-022
+  gd: Chuir an cù eagal oirbh.
+  en: The dog frightened you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-023
+  gd: Thug an tarbh ionnsaigh orra.
+  en: The bull attacked them.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: ionnsaigh
+      itemId: lex:ionnsaigh
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-024
+  gd: Chuir an tarbh eagal orra.
+  en: The bull frightened them.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: eagal
+      itemId: lex:eagal
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-025
+  gd: Is e tuathanach a th' annam.
+  en: I am a farmer.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-026
+  gd: Is e cìobair a th' annam.
+  en: I am a shepherd.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-027
+  gd: Is e tuathanach math a th' annad.
+  en: You are a good farmer.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-028
+  gd: Is e cìobair a th' annad.
+  en: You are a shepherd.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-029
+  gd: Is e bò mhath a th' innte.
+  en: She is a good cow.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: bò
+      itemId: lex:bo
+    - text: mhath
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-030
+  gd: Is e caora laghach a th' innte.
+  en: She is a nice sheep.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: caora
+      itemId: lex:caora
+    - text: laghach
+      itemId: lex:laghach
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-031
+  gd: Is e tuathanaich a th' annainn.
+  en: We are farmers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tuathanaich
+      itemId: lex:tuathanach
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-032
+  gd: Is e cìobairean a th' annainn.
+  en: We are shepherds.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cìobairean
+      itemId: lex:ciobair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-033
+  gd: Is e tuathanaich a th' annaibh.
+  en: You are farmers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tuathanaich
+      itemId: lex:tuathanach
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-034
+  gd: Is e cìobairean a th' annaibh.
+  en: You are shepherds.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: cìobairean
+      itemId: lex:ciobair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-035
+  gd: Is e caoraich a th' annta.
+  en: They are sheep.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: caoraich
+      itemId: lex:caora
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-036
+  gd: Is e laoigh a th' annta.
+  en: They are calves.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: laoigh
+      itemId: lex:laogh
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:farm-animals
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-037
+  gd: Tha an tuathanach moiteil asam.
+  en: The farmer is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-038
+  gd: Tha an cìobair moiteil asam.
+  en: The shepherd is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-039
+  gd: Tha an tuathanach moiteil asad.
+  en: The farmer is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-040
+  gd: Tha an cìobair moiteil asad.
+  en: The shepherd is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-041
+  gd: Fhuair sinn leathar às.
+  en: We got leather from it.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: leathar
+      itemId: lex:leathar
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-042
+  gd: Tha an tuathanach moiteil às.
+  en: The farmer is proud of him.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-043
+  gd: Fhuair sinn bainne aiste.
+  en: We got milk from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: bainne
+      itemId: lex:bainne
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-044
+  gd: Bhleoghainn mi bainne aiste.
+  en: I milked her.
+  altGd: []
+  tokens:
+    - text: Bhleoghainn
+      itemId: lex:bleoghain
+    - text: mi
+      itemId: lex:mi
+    - text: bainne
+      itemId: lex:bainne
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-045
+  gd: Tha an tuathanach moiteil asainn.
+  en: The farmer is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-046
+  gd: Tha an cìobair moiteil asainn.
+  en: The shepherd is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-047
+  gd: Tha an tuathanach moiteil asaibh.
+  en: The farmer is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-048
+  gd: Tha an cìobair moiteil asaibh.
+  en: The shepherd is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-049
+  gd: Fhuair sinn bainne asta.
+  en: We got milk from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: bainne
+      itemId: lex:bainne
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-050
+  gd: Tha an tuathanach moiteil asta.
+  en: The farmer is proud of them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:farm-animals
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-051
+  gd: Cheannaich i bò bhuam.
+  en: She bought a cow from me.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: i
+      itemId: lex:i
+    - text: bò
+      itemId: lex:bo
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-052
+  gd: Fhuair e cuilean bhuam.
+  en: He got a puppy from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: e
+      itemId: lex:e
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-053
+  gd: Cheannaich mi uan bhuat.
+  en: I bought a lamb from you.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: uan
+      itemId: lex:uan
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-054
+  gd: Fhuair mi piseag bhuat.
+  en: I got a kitten from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: piseag
+      itemId: lex:piseag
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-055
+  gd: Cheannaich mi bò bhuaithe.
+  en: I bought a cow from him.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: bò
+      itemId: lex:bo
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-056
+  gd: Fhuair mi cuilean bhuaithe.
+  en: I got a puppy from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-057
+  gd: Cheannaich mi muc bhuaipe.
+  en: I bought a pig from her.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: muc
+      itemId: lex:muc
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-058
+  gd: Fhuair mi piseag bhuaipe.
+  en: I got a kitten from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: piseag
+      itemId: lex:piseag
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-059
+  gd: Cheannaich iad caoraich bhuainn.
+  en: They bought sheep from us.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: iad
+      itemId: lex:iad
+    - text: caoraich
+      itemId: lex:caora
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-060
+  gd: Fhuair iad uan bhuainn.
+  en: They got a lamb from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: uan
+      itemId: lex:uan
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-061
+  gd: Cheannaich sinn tarbh bhuaibh.
+  en: We bought a bull from you.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-062
+  gd: Fhuair sinn cuilean bhuaibh.
+  en: We got a puppy from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-063
+  gd: Cheannaich sinn crodh bhuapa.
+  en: We bought cattle from them.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: crodh
+      itemId: lex:crodh
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-064
+  gd: Fhuair mi pònaidh bhuapa.
+  en: I got a pony from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: pònaidh
+      itemId: lex:ponaidh
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:farm-animals
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-065
+  gd: Tha an tuathanach sgìth dhìom.
+  en: The farmer is tired of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-066
+  gd: Rinn an cìobair fealla-dhà dhìom.
+  en: The shepherd made fun of me.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-067
+  gd: Tha an tuathanach sgìth dhìot.
+  en: The farmer is tired of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-068
+  gd: Rinn an cìobair fealla-dhà dhìot.
+  en: The shepherd made fun of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-069
+  gd: Thuit mi dheth.
+  en: I fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: mi
+      itemId: lex:mi
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-070
+  gd: Thuit i dheth.
+  en: She fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: i
+      itemId: lex:i
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-071
+  gd: Thuit mi dhith.
+  en: I fell off her.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: mi
+      itemId: lex:mi
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-072
+  gd: Thuit e dhith.
+  en: He fell off her.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: e
+      itemId: lex:e
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-073
+  gd: Tha an tuathanach sgìth dhinn.
+  en: The farmer is tired of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-074
+  gd: Rinn an cìobair fealla-dhà dhinn.
+  en: The shepherd made fun of us.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-075
+  gd: Tha an tuathanach sgìth dhibh.
+  en: The farmer is tired of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: sgìth
+      itemId: lex:sgith
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-076
+  gd: Rinn an cìobair fealla-dhà dhibh.
+  en: The shepherd made fun of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: fealla-dhà
+      itemId: lex:fealla-dha
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-077
+  gd: Cheannaich mi cuid dhiubh.
+  en: I bought some of them.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-078
+  gd: Fhuair i cuid dhiubh.
+  en: She got some of them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:farm-animals
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-079
+  gd: Thug an tuathanach uan dhomh.
+  en: The farmer gave me a lamb.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uan
+      itemId: lex:uan
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-080
+  gd: Thug e cuilean dhomh.
+  en: He gave me a puppy.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-081
+  gd: Thug mi cuilean dhut.
+  en: I gave you a puppy.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-082
+  gd: Thug an tuathanach uan dhut.
+  en: The farmer gave you a lamb.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uan
+      itemId: lex:uan
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-083
+  gd: Thug mi fodar dha.
+  en: I gave it fodder.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: fodar
+      itemId: lex:fodar
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-084
+  gd: Thug mi connlach dha.
+  en: I gave it straw.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: connlach
+      itemId: lex:connlach
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-085
+  gd: Thug mi bainne dhi.
+  en: I gave her milk.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: bainne
+      itemId: lex:bainne
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-086
+  gd: Thug mi fodar dhi.
+  en: I gave her fodder.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: fodar
+      itemId: lex:fodar
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-087
+  gd: Thug an tuathanach uan dhuinn.
+  en: The farmer gave us a lamb.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uan
+      itemId: lex:uan
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-088
+  gd: Thug i cuilean dhuinn.
+  en: She gave us a puppy.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: cuilean
+      itemId: lex:cuilean
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-089
+  gd: Thug mi piseag dhuibh.
+  en: I gave you a kitten.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: piseag
+      itemId: lex:piseag
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-090
+  gd: Thug an tuathanach uan dhuibh.
+  en: The farmer gave you a lamb.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uan
+      itemId: lex:uan
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-091
+  gd: Thug mi fodar dhaibh.
+  en: I gave them fodder.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: fodar
+      itemId: lex:fodar
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-092
+  gd: Thug sinn connlach dhaibh.
+  en: We gave them straw.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: connlach
+      itemId: lex:connlach
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:farm-animals
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-093
+  gd: Is leam an cù seo.
+  en: This dog is mine.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leam
+      itemId: form:le.1sg
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-094
+  gd: Is leat an t-each seo.
+  en: This horse is yours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leat
+      itemId: form:le.2sg
+    - text: an
+      itemId: lex:an
+    - text: t-each
+      itemId: lex:each
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-095
+  gd: Is toigh leat cearcan.
+  en: You like hens.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: cearcan
+      itemId: lex:cearc
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-096
+  gd: Is leis an tarbh seo.
+  en: This bull is his.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: an
+      itemId: lex:an
+    - text: tarbh
+      itemId: lex:tarbh
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-097
+  gd: Is toigh leis caoraich.
+  en: He likes sheep.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: caoraich
+      itemId: lex:caora
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-098
+  gd: Is leatha a' bhò seo.
+  en: This cow is hers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: a'
+      itemId: lex:an
+    - text: bhò
+      itemId: lex:bo
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-099
+  gd: Is toigh leatha piseagan.
+  en: She likes kittens.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: piseagan
+      itemId: lex:piseag
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-100
+  gd: Is leinn an tuathanas seo.
+  en: This farm is ours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leinn
+      itemId: form:le.1pl
+    - text: an
+      itemId: lex:an
+    - text: tuathanas
+      itemId: lex:tuathanas
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-101
+  gd: Is toigh leinn uain.
+  en: We like lambs.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: uain
+      itemId: lex:uan
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-102
+  gd: Is leibh na caoraich seo.
+  en: These sheep are yours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leibh
+      itemId: form:le.2pl
+    - text: na
+      itemId: lex:na
+    - text: caoraich
+      itemId: lex:caora
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-103
+  gd: Is toigh leibh muc.
+  en: You like pigs.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: muc
+      itemId: lex:muc
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-104
+  gd: Is leotha an crodh seo.
+  en: These cattle are theirs.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leotha
+      itemId: form:le.3pl
+    - text: an
+      itemId: lex:an
+    - text: crodh
+      itemId: lex:crodh
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-105
+  gd: Is toigh leotha tunnagan.
+  en: They like ducks.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: tunnagan
+      itemId: lex:tunnag
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:farm-animals
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-106
+  gd: Bha dragh air an tuathanach umam.
+  en: The farmer was worried about me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-107
+  gd: Dh'fhaighnich an cìobair umam.
+  en: The shepherd asked after me.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-108
+  gd: Bha dragh air an tuathanach umad.
+  en: The farmer was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-109
+  gd: Dh'fhaighnich an cìobair umad.
+  en: The shepherd asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-110
+  gd: Bha dragh air an tuathanach uime.
+  en: The farmer was worried about him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-111
+  gd: Dh'fhaighnich an cìobair uime.
+  en: The shepherd asked after him.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-112
+  gd: Bha dragh air an tuathanach uimpe.
+  en: The farmer was worried about her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-113
+  gd: Dh'fhaighnich an cìobair uimpe.
+  en: The shepherd asked after her.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-114
+  gd: Bha dragh air an tuathanach umainn.
+  en: The farmer was worried about us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-115
+  gd: Dh'fhaighnich an cìobair umainn.
+  en: The shepherd asked after us.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-116
+  gd: Bha dragh air an tuathanach umaibh.
+  en: The farmer was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-117
+  gd: Dh'fhaighnich an cìobair umaibh.
+  en: The shepherd asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-118
+  gd: Bha dragh air an tuathanach umpa.
+  en: The farmer was worried about them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-119
+  gd: Dh'fhaighnich an cìobair umpa.
+  en: The shepherd asked after them.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:farm-animals
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-120
+  gd: Bhruidhinn an tuathanach rium.
+  en: The farmer spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-121
+  gd: Bha an cù laghach rium.
+  en: The dog was nice to me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-122
+  gd: Bhruidhinn an tuathanach riut.
+  en: The farmer spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-123
+  gd: Bha an cù laghach riut.
+  en: The dog was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-124
+  gd: Bhruidhinn an cìobair ris.
+  en: The shepherd spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-125
+  gd: Bha an cù laghach ris.
+  en: The dog was nice to him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-126
+  gd: Bhruidhinn an cìobair rithe.
+  en: The shepherd spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-127
+  gd: Bha an cù laghach rithe.
+  en: The dog was nice to her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-128
+  gd: Bhruidhinn an tuathanach ruinn.
+  en: The farmer spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-129
+  gd: Bha an cù laghach ruinn.
+  en: The dog was nice to us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-130
+  gd: Bhruidhinn an cìobair ribh.
+  en: The shepherd spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: cìobair
+      itemId: lex:ciobair
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-131
+  gd: Bha an cù laghach ribh.
+  en: The dog was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-132
+  gd: Bhruidhinn an tuathanach riutha.
+  en: The farmer spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tuathanach
+      itemId: lex:tuathanach
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-farm-animals-133
+  gd: Bha an cù laghach riutha.
+  en: The dog was nice to them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: cù
+      itemId: lex:cu
+    - text: laghach
+      itemId: lex:laghach
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:farm-animals
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
