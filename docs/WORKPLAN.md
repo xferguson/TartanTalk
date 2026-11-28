@@ -461,6 +461,16 @@ Domain tasks are pure TypeScript with unit tests and no UI. Data tasks are YAML 
 
 - **Depends on:** W-CONTENT-50
 
+### W-PRECACHE-LIMIT
+
+- **Status:** in progress (ccr-0c36b99b-7t6kn6)
+
+**Keep the whole app precached as content grows.** W-PREP-COVERAGE wave 3 took the main chunk to 2.12 MB, over Workbox's 2 MiB default `maximumFileSizeToCacheInBytes`, so the build failed. Without that check, the chunk would have been silently left out of the service worker's precache and the app would not load offline. Raise the limit to 8 MiB, enough for full sentence coverage (about 3.5 MB projected). Lazy-loading content per topic stays a backlog option (see learning `content-bundle-size`).
+
+- **Owns:** `vite.config.ts` (workbox options only), `docs/WORKPLAN.md` (this row)
+
+- **Depends on:** none
+
 ## Backlog (unscheduled)
 Not part of any wave. Scheduled when the time is right.
 

@@ -12,7 +12,13 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      workbox: { globPatterns: ['**/*.{js,css,html,png,svg,woff2,json}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,png,svg,woff2,json}'],
+        // All content is bundled into the main chunk, which passed Workbox's 2 MiB default as sentences grew
+        // (2.1 MB raw, about 270 kB gzipped). Anything over the limit is silently left out of the precache,
+        // which would break offline use. Lazy-loading content per topic would be the longer-term fix.
+        maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
+      },
       includeAssets: ['icons/favicon-32.png', 'icons/apple-touch-icon.png'],
       manifest: {
         name: 'Tartan Talk',
