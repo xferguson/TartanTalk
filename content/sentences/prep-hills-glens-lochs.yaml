@@ -1,0 +1,3502 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-hills-glens-lochs-001
+  gd: Tha taigh agam anns a' ghleann.
+  en: I have a house in the glen.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: taigh
+      itemId: lex:taigh
+    - text: agam
+      itemId: form:aig.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-002
+  gd: Tha mapa agad.
+  en: You have a map.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mapa
+      itemId: lex:mapa
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-003
+  gd: Tha taigh agad anns a' ghleann.
+  en: You have a house in the glen.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: taigh
+      itemId: lex:taigh
+    - text: agad
+      itemId: form:aig.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-004
+  gd: Tha fearann aige.
+  en: He has land.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fearann
+      itemId: lex:fearann
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-005
+  gd: Tha mapa aice.
+  en: She has a map.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mapa
+      itemId: lex:mapa
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-006
+  gd: Tha taigh aice anns a' ghleann.
+  en: She has a house in the glen.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: taigh
+      itemId: lex:taigh
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-007
+  gd: Tha mapa againn.
+  en: We have a map.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mapa
+      itemId: lex:mapa
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-008
+  gd: Tha fearann againn.
+  en: We have land.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fearann
+      itemId: lex:fearann
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-009
+  gd: Tha mapa agaibh.
+  en: You have a map.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mapa
+      itemId: lex:mapa
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-010
+  gd: Tha taigh agaibh anns a' ghleann.
+  en: You have a house in the glen.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: taigh
+      itemId: lex:taigh
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-011
+  gd: Tha fearann aca.
+  en: They have land.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fearann
+      itemId: lex:fearann
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-012
+  gd: Tha mapa aca.
+  en: They have a map.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mapa
+      itemId: lex:mapa
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-013
+  gd: Thàinig an ceò orm.
+  en: The mist came down on me.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-014
+  gd: Bha eagal orm air a' chreig.
+  en: I was afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: orm
+      itemId: form:air.1sg
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-015
+  gd: Thàinig an ceò ort.
+  en: The mist came down on you.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-016
+  gd: Bha eagal ort air a' chreig.
+  en: You were afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: ort
+      itemId: form:air.2sg
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-017
+  gd: Thàinig an ceò air.
+  en: The mist came down on him.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-018
+  gd: Bha eagal air air a' chreig.
+  en: He was afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: air
+      itemId: form:air.3sg-m
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-019
+  gd: Thàinig an ceò oirre.
+  en: The mist came down on her.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-020
+  gd: Bha eagal oirre air a' chreig.
+  en: She was afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-021
+  gd: Thàinig an ceò oirnn.
+  en: The mist came down on us.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-022
+  gd: Bha eagal oirnn air a' chreig.
+  en: We were afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-023
+  gd: Thàinig an ceò oirbh.
+  en: The mist came down on you.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-024
+  gd: Bha eagal oirbh air a' chreig.
+  en: You were afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-025
+  gd: Thàinig an ceò orra.
+  en: The mist came down on them.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-air-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-026
+  gd: Bha eagal orra air a' chreig.
+  en: They were afraid on the crag.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: eagal
+      itemId: lex:eagal
+    - text: orra
+      itemId: form:air.3pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: chreig
+      itemId: lex:creag
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-027
+  gd: Is e coisiche a th' annam.
+  en: I am a walker.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-028
+  gd: Is e coisiche làidir a th' annam.
+  en: I am a strong walker.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-029
+  gd: Is e coisiche a th' annad.
+  en: You are a walker.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-030
+  gd: Is e coisiche làidir a th' annad.
+  en: You are a strong walker.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-031
+  gd: Tha uamh innte.
+  en: There is a cave in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: uamh
+      itemId: lex:uamh
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-032
+  gd: Tha eas innte.
+  en: There is a waterfall in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: eas
+      itemId: lex:eas
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-033
+  gd: Is e coisichean a th' annainn.
+  en: We are walkers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-034
+  gd: Is e coisichean làidir a th' annainn.
+  en: We are strong walkers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-035
+  gd: Is e coisichean a th' annaibh.
+  en: You are walkers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-036
+  gd: Is e coisichean làidir a th' annaibh.
+  en: You are strong walkers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: làidir
+      itemId: lex:laidir
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-037
+  gd: Tha lochan annta.
+  en: There are small lochs in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: lochan
+      itemId: lex:lochan
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-038
+  gd: Tha uamhan annta.
+  en: There are caves in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: uamhan
+      itemId: lex:uamh
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-039
+  gd: Tha mo charaidean moiteil asam.
+  en: My friends are proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mo
+      itemId: lex:mo
+    - text: charaidean
+      itemId: lex:caraid
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-040
+  gd: Tha na coisichean moiteil asam.
+  en: The walkers are proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: na
+      itemId: lex:na
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-041
+  gd: Tha do charaidean moiteil asad.
+  en: Your friends are proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: do
+      itemId: lex:do-your
+    - text: charaidean
+      itemId: lex:caraid
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-042
+  gd: Tha na coisichean moiteil asad.
+  en: The walkers are proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: na
+      itemId: lex:na
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-043
+  gd: Thàinig sruth às.
+  en: A stream came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: sruth
+      itemId: lex:sruth
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-044
+  gd: Thàinig abhainn às.
+  en: A river came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-045
+  gd: Thàinig sruth aiste.
+  en: A stream came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: sruth
+      itemId: lex:sruth
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-046
+  gd: Thàinig ceò aiste.
+  en: Mist came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: ceò
+      itemId: lex:ceo
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-047
+  gd: Tha ar teaghlach moiteil asainn.
+  en: Our family is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ar
+      itemId: lex:ar
+    - text: teaghlach
+      itemId: lex:teaghlach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-048
+  gd: Tha na coisichean moiteil asainn.
+  en: The walkers are proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: na
+      itemId: lex:na
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-049
+  gd: Tha ur caraidean moiteil asaibh.
+  en: Your friends are proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ur
+      itemId: lex:ur
+    - text: caraidean
+      itemId: lex:caraid
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-050
+  gd: Tha na coisichean moiteil asaibh.
+  en: The walkers are proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: na
+      itemId: lex:na
+    - text: coisichean
+      itemId: lex:coisiche
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-051
+  gd: Thàinig sruthan asta.
+  en: Streams came out of them.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: sruthan
+      itemId: lex:sruth
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-052
+  gd: Thàinig ceò asta.
+  en: Mist came out of them.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: ceò
+      itemId: lex:ceo
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-053
+  gd: Fhuair i mapa bhuam.
+  en: She got a map from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-054
+  gd: Dh'fhalbh an ceò bhuam.
+  en: The mist went away from me.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-055
+  gd: Fhuair mi mapa bhuat.
+  en: I got a map from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-056
+  gd: Dh'fhalbh an ceò bhuat.
+  en: The mist went away from you.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-057
+  gd: Fhuair mi mapa bhuaithe.
+  en: I got a map from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-058
+  gd: Cheannaich mi fearann bhuaithe.
+  en: I bought land from him.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: fearann
+      itemId: lex:fearann
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-059
+  gd: Fhuair mi mapa bhuaipe.
+  en: I got a map from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-060
+  gd: Cheannaich sinn fearann bhuaipe.
+  en: We bought land from her.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: fearann
+      itemId: lex:fearann
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-061
+  gd: Fhuair iad mapa bhuainn.
+  en: They got a map from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-062
+  gd: Dh'fhalbh an ceò bhuainn.
+  en: The mist went away from us.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: an
+      itemId: lex:an
+    - text: ceò
+      itemId: lex:ceo
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-063
+  gd: Fhuair sinn mapa bhuaibh.
+  en: We got a map from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-064
+  gd: Cheannaich iad fearann bhuaibh.
+  en: They bought land from you.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: iad
+      itemId: lex:iad
+    - text: fearann
+      itemId: lex:fearann
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-065
+  gd: Fhuair sinn mapa bhuapa.
+  en: We got a map from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: mapa
+      itemId: lex:mapa
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-066
+  gd: Cheannaich mi fearann bhuapa.
+  en: I bought land from them.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: fearann
+      itemId: lex:fearann
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-067
+  gd: Thug mi dhìom mo bhrògan.
+  en: I took off my shoes.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: mo
+      itemId: lex:mo
+    - text: bhrògan
+      itemId: lex:brog
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-068
+  gd: Dh'fhaighnich an coisiche dhìom.
+  en: The walker asked me.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-069
+  gd: Thoir dhìot do bhrògan!
+  en: Take off your shoes!
+  altGd: []
+  tokens:
+    - text: Thoir
+      itemId: lex:thoir
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: do
+      itemId: lex:do-your
+    - text: bhrògan
+      itemId: lex:brog
+    - text: "!"
+      itemId: null
+  pattern: V-de-P-X-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-070
+  gd: Dh'fhaighnich an coisiche dhìot.
+  en: The walker asked you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-071
+  gd: Thuit clach dheth.
+  en: A stone fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: clach
+      itemId: lex:cloch
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-072
+  gd: Thug e dheth a bhrògan.
+  en: He took off his shoes.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: a
+      itemId: lex:a
+    - text: bhrògan
+      itemId: lex:brog
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-a-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-073
+  gd: Thuit clach dhith.
+  en: A stone fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: clach
+      itemId: lex:cloch
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-074
+  gd: Thug i dhith a brògan.
+  en: She took off her shoes.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: a
+      itemId: lex:a
+    - text: brògan
+      itemId: lex:brog
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-a-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-075
+  gd: Thug sinn dhinn ar brògan.
+  en: We took off our shoes.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: ar
+      itemId: lex:ar
+    - text: brògan
+      itemId: lex:brog
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-076
+  gd: Dh'fhaighnich an coisiche dhinn.
+  en: The walker asked us.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-077
+  gd: Thug sibh dhibh ur brògan.
+  en: You took off your shoes.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sibh
+      itemId: lex:sibh
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: ur
+      itemId: lex:ur
+    - text: brògan
+      itemId: lex:brog
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-078
+  gd: Dh'fhaighnich an coisiche dhibh.
+  en: The walker asked you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-079
+  gd: Streap sinn cuid dhiubh.
+  en: We climbed some of them.
+  altGd: []
+  tokens:
+    - text: Streap
+      itemId: lex:streap
+    - text: sinn
+      itemId: lex:sinn
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-080
+  gd: Thuit clachan dhiubh.
+  en: Stones fell off them.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: clachan
+      itemId: lex:cloch
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-081
+  gd: Dh'innis e an t-slighe dhomh.
+  en: He told me the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-082
+  gd: Thug i mapa dhomh.
+  en: She gave me a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-083
+  gd: Dh'innis mi an t-slighe dhut.
+  en: I told you the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-084
+  gd: Thug mi mapa dhut.
+  en: I gave you a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-085
+  gd: Dh'innis mi an t-slighe dha.
+  en: I told him the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-086
+  gd: Thug mi mapa dha.
+  en: I gave him a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-087
+  gd: Dh'innis e an t-slighe dhi.
+  en: He told her the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-088
+  gd: Thug e mapa dhi.
+  en: He gave her a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-089
+  gd: Dh'innis an coisiche an t-slighe dhuinn.
+  en: The walker told us the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-090
+  gd: Thug iad mapa dhuinn.
+  en: They gave us a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-091
+  gd: Dh'innis mi an t-slighe dhuibh.
+  en: I told you the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-092
+  gd: Thug sinn mapa dhuibh.
+  en: We gave you a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-093
+  gd: Dh'innis sinn an t-slighe dhaibh.
+  en: We told them the way.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: sinn
+      itemId: lex:sinn
+    - text: an
+      itemId: lex:an
+    - text: t-slighe
+      itemId: lex:slighe
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-094
+  gd: Thug mi mapa dhaibh.
+  en: I gave them a map.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: mapa
+      itemId: lex:mapa
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-095
+  gd: Is toigh leam beanntan.
+  en: I like mountains.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leam
+      itemId: form:le.1sg
+    - text: beanntan
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-096
+  gd: Choisich i leam.
+  en: She walked with me.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: i
+      itemId: lex:i
+    - text: leam
+      itemId: form:le.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-097
+  gd: Is toigh leat lochan.
+  en: You like small lochs.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: lochan
+      itemId: lex:lochan
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-098
+  gd: Choisich mi leat.
+  en: I walked with you.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: leat
+      itemId: form:le.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-099
+  gd: Is toigh leis gleann.
+  en: He likes a glen.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: gleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-100
+  gd: Choisich mi leis.
+  en: I walked with him.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-101
+  gd: Is toigh leatha eileanan.
+  en: She likes islands.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: eileanan
+      itemId: lex:eilean
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-102
+  gd: Choisich mi leatha.
+  en: I walked with her.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-103
+  gd: Is toigh leinn a' bheinn.
+  en: We like the mountain.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-104
+  gd: Choisich iad leinn.
+  en: They walked with us.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: iad
+      itemId: lex:iad
+    - text: leinn
+      itemId: form:le.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-105
+  gd: Is toigh leibh an gleann.
+  en: You like the glen.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: an
+      itemId: lex:an
+    - text: gleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-106
+  gd: Choisich sinn leibh.
+  en: We walked with you.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: leibh
+      itemId: form:le.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-107
+  gd: Is toigh leotha an loch.
+  en: They like the loch.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: an
+      itemId: lex:an
+    - text: loch
+      itemId: lex:loch
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-108
+  gd: Choisich sinn leotha.
+  en: We walked with them.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: leotha
+      itemId: form:le.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-le-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-109
+  gd: Bha dragh oirre umam air a' bheinn.
+  en: She was worried about me on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: umam
+      itemId: form:mu.1sg
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-110
+  gd: Bha iomagain orra umam anns a' cheò.
+  en: They were worried about me in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orra
+      itemId: form:air.3pl
+    - text: umam
+      itemId: form:mu.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-111
+  gd: Bha dragh orm umad air a' bheinn.
+  en: I was worried about you on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orm
+      itemId: form:air.1sg
+    - text: umad
+      itemId: form:mu.2sg
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-112
+  gd: Bha iomagain oirnn umad anns a' cheò.
+  en: We were worried about you in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umad
+      itemId: form:mu.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-113
+  gd: Bha dragh oirre uime air a' bheinn.
+  en: She was worried about him on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-114
+  gd: Bha iomagain orm uime anns a' cheò.
+  en: I was worried about him in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-115
+  gd: Bha dragh orm uimpe air a' bheinn.
+  en: I was worried about her on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orm
+      itemId: form:air.1sg
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-116
+  gd: Bha iomagain oirnn uimpe anns a' cheò.
+  en: We were worried about her in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-117
+  gd: Bha dragh orra umainn air a' bheinn.
+  en: They were worried about us on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orra
+      itemId: form:air.3pl
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-118
+  gd: Bha iomagain oirre umainn anns a' cheò.
+  en: She was worried about us in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-119
+  gd: Bha dragh oirnn umaibh air a' bheinn.
+  en: We were worried about you on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-120
+  gd: Bha iomagain orm umaibh anns a' cheò.
+  en: I was worried about you in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-121
+  gd: Bha dragh oirnn umpa air a' bheinn.
+  en: We were worried about them on the mountain.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: air
+      itemId: lex:air
+    - text: a'
+      itemId: lex:an
+    - text: bheinn
+      itemId: lex:beinn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-air-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-122
+  gd: Bha iomagain orm umpa anns a' cheò.
+  en: I was worried about them in the mist.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: cheò
+      itemId: lex:ceo
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-123
+  gd: Choisich i còmhla rium anns a' ghleann.
+  en: She walked with me in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: i
+      itemId: lex:i
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rium
+      itemId: form:ri.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-124
+  gd: Bhruidhinn an coisiche rium.
+  en: The walker spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-125
+  gd: Choisich mi còmhla riut anns a' ghleann.
+  en: I walked with you in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riut
+      itemId: form:ri.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-126
+  gd: Bhruidhinn an coisiche riut.
+  en: The walker spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-127
+  gd: Choisich mi còmhla ris anns a' ghleann.
+  en: I walked with him in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-128
+  gd: Bhruidhinn an coisiche ris.
+  en: The walker spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-129
+  gd: Choisich mi còmhla rithe anns a' ghleann.
+  en: I walked with her in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-130
+  gd: Bhruidhinn an coisiche rithe.
+  en: The walker spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-131
+  gd: Choisich iad còmhla ruinn anns a' ghleann.
+  en: They walked with us in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: iad
+      itemId: lex:iad
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-132
+  gd: Bhruidhinn an coisiche ruinn.
+  en: The walker spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-133
+  gd: Choisich sinn còmhla ribh anns a' ghleann.
+  en: We walked with you in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-134
+  gd: Bhruidhinn an coisiche ribh.
+  en: The walker spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-135
+  gd: Choisich sinn còmhla riutha anns a' ghleann.
+  en: We walked with them in the glen.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghleann
+      itemId: lex:gleann
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-hills-glens-lochs-136
+  gd: Bhruidhinn an coisiche riutha.
+  en: The walker spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: coisiche
+      itemId: lex:coisiche
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:hills-glens-lochs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
