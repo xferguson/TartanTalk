@@ -561,6 +561,20 @@ _Reweave and Tangles needed the B6 question card before the Loom screen (W2-G) e
 
 - **Status:** resolved (the shelf now uses the shared length table, #72)
 
+### draft-next-wave-during-ci
+
+_Drafting the next batch while the current PR's CI runs halved the time per wave._
+
+- **Type:** efficiency
+
+- **Seen in:** #95, #96, #98, #99, #100, #101, #102
+
+- **Detail:** W-PREP-COVERAGE shipped two topics per PR. Each PR spent a minute or two in CI, plus merge-on-green. Drafting the next two topics in the scratchpad during that wait, and dry-running `npm run link-sentences` (then deleting its output, so the open PR's branch stayed untouched), meant every wave was already linked and checked when the previous one merged. Most problems were caught in the dry run: duplicates of existing sentences, lexicon spellings (`ocras` not `acras`, `gearr` for `gheàrr`), ambiguous words (`saor`) and missing cells. The `write-sentences` audit then took about a minute per wave.
+
+- **Resolution:** For multi-PR content work, prepare wave N+1 while wave N is in CI. After a dry run, `rm` the generated file and check `git status` before touching the branch. Re-link on fresh `main` after the merge, because the linker deduplicates against what has merged.
+
+- **Status:** resolved
+
 ### ell-weighting-has-no-owner-yet
 
 _The spec says per-kind length weighting is "in W2-B", but a screen needs it first._
@@ -650,7 +664,7 @@ _Content PRs must commit the regenerated `src/content/generated/`._
 
 - **Type:** mistake
 
-- **Seen in:** #29, #80, #87, #89, #92, #95, #96 (regenerated in the same PR, so CI passed first time)
+- **Seen in:** #29, #80, #87, #89, #92, #95, #96, #98, #99, #100, #101, #102 (regenerated in the same PR, so CI passed first time)
 
 - **Detail:** CI runs `npm run content` and fails if `src/content/generated` differs. A data-only PR (W1-I) added tartans without regenerating, so CI went red. That folder is outside a data task's Owns paths.
 
