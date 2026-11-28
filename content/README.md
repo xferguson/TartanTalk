@@ -25,6 +25,9 @@ Do not write `kind`. It comes from the folder.
 
 Every problem is printed with its file and entry, and nothing is written until all are fixed.
 
+## Cues for look-alike words
+Give a word or form an optional `cue` when its English gloss matches another item's (`ri` and `do` are both "to"). The app shows it under the English on a typed bare-word card, and never on a sentence, where the context is the clue. Describe how the word is used (e.g. "speaking, listening"), and never include the answer itself.
+
 ## Honest metadata
 - Set `review` truthfully: `sourced` (from a cited source), `generated` (AI draft), `unreviewed`, `verified` (checked by a fluent speaker) or `flagged`.
 - Set a tartan's `verified: false` until its sett has been checked against the register.

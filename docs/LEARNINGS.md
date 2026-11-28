@@ -784,3 +784,11 @@ _A smoke test that asserts a placeholder's heading breaks when the real screen l
 - **Detail:** Implicit credit skips only the cloze target, so a typed sentence that also rates its words would credit them twice. `rateReview` takes `covers` and hands implicit credit only the other words. `contracts` in `types.ts` stayed unchanged: the rung is derived from the existing log.
 - **Resolution:** Rate the covered words explicitly and exclude them from implicit credit.
 - **Status:** resolved
+
+### L31. Bare-word cards cannot tell apart prepositions that share an English gloss
+- **Type:** difficulty
+- **Tally:** 1
+- **Seen in:** (this PR)
+- **Detail:** `ri` and `do` (and their forms, `rium` and `dhomh`) are all "to", so a typed card showing only "to me" is a guess. Sentences need no help, because the learner should pick the preposition from the context.
+- **Resolution:** An optional `cue` on words and forms, shown only on bare-word typed cards and never on sentences. Cues are drafted by Claude and sit under `review: unreviewed` with the rest of the preposition content. Add a cue whenever a new pair of look-alike glosses turns up.
+- **Status:** resolved

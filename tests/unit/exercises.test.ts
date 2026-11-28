@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { loadContent } from '../../src/content';
 import { MAX_OPTIONS, buildCloze, buildProduce, buildRecognise, clozeTargets, seededRng } from '../../src/domain/exercises';
 import { markLearned, newProgress } from '../../src/domain/scheduler';
 import type { ItemId, Progress } from '../../src/domain/types';
@@ -99,5 +100,31 @@ describe('buildProduce', () => {
   it('prompts with the English and accepts the Gaelic and its alternatives', () => {
     expect(buildProduce(agam)).toEqual({ type: 'produce', itemId: agam.id, prompt: 'at me', answer: 'agam', altAnswers: [] });
     expect(buildProduce({ ...iLoveYou, altGd: ['Tha gaol agam ort-sa.'] }).altAnswers).toEqual(['Tha gaol agam ort-sa.']);
+  });
+
+  // "ri" and "do" are both "to": a bare English prompt cannot tell them apart, so a word may carry a cue.
+  it('shows a word or form cue as a clue on a bare-word card', () => {
+    expect(buildProduce({ ...agam, cue: 'with having' }).cue).toBe('with having');
+  });
+
+  it('never shows a cue on a sentence card, where the context is the clue', () => {
+    const withCue = { ...iLoveYou, cue: 'should not appear' } as unknown as typeof iLoveYou;
+    expect(buildProduce(withCue)).not.toHaveProperty('cue');
+  });
+
+  it('leaves the cue off when the item has none', () => {
+    expect(buildProduce(agam)).not.toHaveProperty('cue');
+  });
+});
+
+describe('ri and do cues in the real content', () => {
+  // Both are "to" in English, so a bare "to me" card is a coin flip without a cue.
+  it('gives every ri and do word and form a cue, and the two cues differ', () => {
+    const { lexemes, forms } = loadContent();
+    const items = [...lexemes, ...forms].filter((i) => (i.kind === 'lexeme' ? i.id : i.lexemeId).match(/^lex:(ri|do)$/));
+    expect(items.length).toBe(16);
+    for (const i of items) expect(i.cue, i.id).toBeTruthy();
+    const cueOf = (id: string) => items.find((i) => i.id === id)?.cue;
+    expect(cueOf('lex:ri')).not.toBe(cueOf('lex:do'));
   });
 });

@@ -22,6 +22,8 @@ export interface Lexeme {
   pos: 'noun' | 'verb' | 'adjective' | 'adverb' | 'preposition' | 'pronoun' | 'article' | 'conjunction' | 'particle' | 'numeral' | 'other';
   gender?: 'm' | 'f';
   freqRank?: number;
+  /** Clue for typed bare-word cards where two items share an English gloss (ri / do: "to"). Never shown on sentences. */
+  cue?: string;
   tags: string[];
   audio?: string;
   source: Source;
@@ -37,6 +39,8 @@ export interface Form {
   gd: string;
   en: string;
   person?: Person;
+  /** Clue for typed bare-word cards where two items share an English gloss (ri / do: "to"). Never shown on sentences. */
+  cue?: string;
   tags: string[];
   audio?: string;
   source: Source;

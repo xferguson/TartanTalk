@@ -49,7 +49,7 @@ export function ExercisePanel({ exercise, feedback, onSubmit, showCorrect = true
           <Options exercise={exercise} answered={answered} onSubmit={onSubmit} showCorrect={showCorrect} gaelic />
         </>
       )}
-      {exercise.type === 'produce' && <Typed key={`${exercise.itemId}:${attempt}`}prompt={exercise.prompt} answered={answered} onSubmit={onSubmit} />}
+      {exercise.type === 'produce' && <Typed key={`${exercise.itemId}:${attempt}`}prompt={exercise.prompt} cue={exercise.cue} answered={answered} onSubmit={onSubmit} />}
       {feedback && <FeedbackLine feedback={feedback} answer={feedback.check.matched} />}
     </div>
   );
@@ -90,7 +90,7 @@ function Options({
   );
 }
 
-function Typed({ prompt, answered, onSubmit }: { prompt: string; answered: boolean; onSubmit: (r: string) => void }) {
+function Typed({ prompt, cue, answered, onSubmit }: { prompt: string; cue?: string; answered: boolean; onSubmit: (r: string) => void }) {
   const ref = useRef<HTMLInputElement>(null);
   const [value, setValue] = useState('');
   // Typed is remounted per item, so focusing on mount means once per new card (opens the keyboard).
@@ -104,6 +104,7 @@ function Typed({ prompt, answered, onSubmit }: { prompt: string; answered: boole
   return (
     <form onSubmit={submit} className={styles.form}>
       <p className={styles.prompt}>{prompt}</p>
+      {cue && <p className={styles.hint}>{cue}</p>}
       <input
         ref={ref}
         className={`${styles.input} ${answered ? styles.inputFeedback : ''}`}

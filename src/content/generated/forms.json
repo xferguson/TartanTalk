@@ -762,6 +762,7 @@
     "gd": "dhuinn",
     "en": "to us",
     "person": "1pl",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -780,6 +781,7 @@
     "gd": "dhomh",
     "en": "to me",
     "person": "1sg",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -798,6 +800,7 @@
     "gd": "dhuibh",
     "en": "to you (plural or formal)",
     "person": "2pl",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -816,6 +819,7 @@
     "gd": "dhut",
     "en": "to you",
     "person": "2sg",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -834,6 +838,7 @@
     "gd": "dhaibh",
     "en": "to them",
     "person": "3pl",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -852,6 +857,7 @@
     "gd": "dhi",
     "en": "to her",
     "person": "3sg-f",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -870,6 +876,7 @@
     "gd": "dha",
     "en": "to him",
     "person": "3sg-m",
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "prep:do",
       "grammar:pronominal-preposition"
@@ -1140,6 +1147,7 @@
     "gd": "ruinn",
     "en": "to us",
     "person": "1pl",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1158,6 +1166,7 @@
     "gd": "rium",
     "en": "to me",
     "person": "1sg",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1176,6 +1185,7 @@
     "gd": "ribh",
     "en": "to you (plural or formal)",
     "person": "2pl",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1194,6 +1204,7 @@
     "gd": "riut",
     "en": "to you",
     "person": "2sg",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1212,6 +1223,7 @@
     "gd": "riutha",
     "en": "to them",
     "person": "3pl",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1230,6 +1242,7 @@
     "gd": "rithe",
     "en": "to her",
     "person": "3sg-f",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
@@ -1248,6 +1261,7 @@
     "gd": "ris",
     "en": "to him",
     "person": "3sg-m",
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "prep:ri",
       "grammar:pronominal-preposition"
