@@ -285,7 +285,7 @@
   review: generated
 
 - id: sent:weaving-018
-  gd: "Dè an dath a th' air.3sg-m?"
+  gd: "Dè an dath a th' air?"
   en: "What colour is it?"
   altGd: []
   tokens:
@@ -639,7 +639,7 @@
   review: generated
 
 - id: sent:weaving-039
-  gd: "Tha falt ruadh air.3sg-m."
+  gd: "Tha falt ruadh air."
   en: "He has red hair."
   altGd: []
   tokens:

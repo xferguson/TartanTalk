@@ -96,6 +96,10 @@ describe('createLinker', () => {
     expect(linker.link('Tha litir air bàta.').tokens[2].itemId).toBe('lex:air');
   });
 
+  it("reads air before a' and a noun as the preposition", () => {
+    expect(linker.link("Tha litir air a' bhàta.").tokens[2].itemId).toBe('lex:air');
+  });
+
   it('reads a form followed by a pronoun as the form', () => {
     expect(linker.link('Tha air mi.').tokens[1].itemId).toBe('form:air.3sg-m');
   });

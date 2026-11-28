@@ -113,10 +113,10 @@ export function createLinker(lexicon: Lexicon): Linker {
       });
 
       const isWord = (i: number) => i < options.length && !PUNCTUATION.test(options[i].text);
-      const firstId = (i: number) => (isWord(i) ? options[i].ids[0] ?? null : null);
+      const nextIds = (i: number) => (isWord(i) ? options[i].ids.filter((id): id is string => id !== null) : []);
       const tokens: Token[] = options.map(({ text, ids }, i) => {
         let pick = ids;
-        if (ids.length > 1) pick = disambiguate(fold(text), ids as string[], i, firstId(i + 1), pos);
+        if (ids.length > 1) pick = disambiguate(fold(text), ids as string[], i, nextIds(i + 1), pos);
         if (pick.length === 0) problems.push(`"${text}": no matching word; add it to the lexicon or write ${text}{lex:id}`);
         else if (pick.length > 1) problems.push(`"${text}": could be ${pick.join(' or ')}; write ${text}{id}`);
         return { text, itemId: pick[0] ?? null };
@@ -134,17 +134,18 @@ function disambiguate(
   word: string,
   ids: string[],
   index: number,
-  next: string | null,
+  next: readonly string[],
   pos: ReadonlyMap<string, string>,
 ): string[] {
   const has = (id: string) => ids.includes(id);
   // The bare preposition takes a noun phrase after it; the pronominal form stands alone (leis i: "with him, her").
   const form = ids.find((id) => id.startsWith('form:'));
   if (form) {
-    const startsNounPhrase = next !== null && (NOUN_PHRASE_POS.has(pos.get(next) ?? '') || POSSESSIVES.has(next));
+    // Any reading counts: a' could be the article or the verbal particle until its own rule runs.
+    const startsNounPhrase = next.some((id) => NOUN_PHRASE_POS.has(pos.get(id) ?? '') || POSSESSIVES.has(id));
     return startsNounPhrase ? ids.filter((id) => !id.startsWith('form:')) : [form];
   }
-  if (word === "a'" && has('lex:ag') && has('lex:an')) return [next && pos.get(next) === 'verb' ? 'lex:ag' : 'lex:an'];
+  if (word === "a'" && has('lex:ag') && has('lex:an')) return [next.some((id) => pos.get(id) === 'verb') ? 'lex:ag' : 'lex:an'];
   if ((word === 'an' || word === 'am') && has('lex:an-q')) return [index === 0 ? 'lex:an-q' : 'lex:an'];
   if (word === 'is' && has('lex:is') && has('lex:agus')) return [index === 0 ? 'lex:is' : 'lex:agus'];
   return ids;
