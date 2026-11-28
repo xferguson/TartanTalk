@@ -1,0 +1,3027 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-proverbs-001
+  gd: Tha gliocas agam.
+  en: I have wisdom.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: agam
+      itemId: form:aig.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-002
+  gd: Tha foighidinn aice.
+  en: She has patience.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-003
+  gd: Tha gliocas aice.
+  en: She has wisdom.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-004
+  gd: Tha foighidinn againn.
+  en: We have patience.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-005
+  gd: Tha gliocas agaibh.
+  en: You have wisdom.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-006
+  gd: Tha foighidinn agaibh.
+  en: You have patience.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-007
+  gd: Tha gliocas aca.
+  en: They have wisdom.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-008
+  gd: Chan eil foighidinn aca.
+  en: They have no patience.
+  altGd: []
+  tokens:
+    - text: Chan
+      itemId: lex:cha
+    - text: eil
+      itemId: lex:eil
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: X-eil-N-aig-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-009
+  gd: Tha urram aice orm.
+  en: She respects me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-010
+  gd: Tha urram agam ort.
+  en: I respect you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: agam
+      itemId: form:aig.1sg
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-011
+  gd: Chuir e breug ort.
+  en: He told a lie about you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:proverbs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-012
+  gd: Tha urram agam oirre.
+  en: I respect her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: agam
+      itemId: form:aig.1sg
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-013
+  gd: Chuir e breug oirre.
+  en: He told a lie about her.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:proverbs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-014
+  gd: Tha urram aca oirnn.
+  en: They respect us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: aca
+      itemId: form:aig.3pl
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-015
+  gd: Chuir iad breug oirnn.
+  en: They told a lie about us.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: iad
+      itemId: lex:iad
+    - text: breug
+      itemId: lex:breug
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:proverbs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-016
+  gd: Tha urram againn oirbh.
+  en: We respect you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: againn
+      itemId: form:aig.1pl
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-017
+  gd: Chuir e breug oirbh.
+  en: He told a lie about you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:proverbs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-018
+  gd: Tha urram againn orra.
+  en: We respect them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: urram
+      itemId: lex:urram
+    - text: againn
+      itemId: form:aig.1pl
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-air-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-019
+  gd: Chuir i breug orra.
+  en: She told a lie about them.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: i
+      itemId: lex:i
+    - text: breug
+      itemId: lex:breug
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-air-P
+  tags:
+    - topic:proverbs
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-020
+  gd: Is e amadan a th' annam.
+  en: I am a fool.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: amadan
+      itemId: lex:amadan
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-021
+  gd: Tha gliocas annam.
+  en: There is wisdom in me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-022
+  gd: Is e amadan a th' annad.
+  en: You are a fool.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: amadan
+      itemId: lex:amadan
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-023
+  gd: Tha gliocas annad.
+  en: There is wisdom in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-024
+  gd: Tha mathas innte.
+  en: There is goodness in her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mathas
+      itemId: lex:mathas
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-025
+  gd: Is e amadain a th' annainn.
+  en: We are fools.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: amadain
+      itemId: lex:amadan
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-026
+  gd: Tha gliocas annainn.
+  en: There is wisdom in us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-027
+  gd: Is e amadain a th' annaibh.
+  en: You are fools.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: amadain
+      itemId: lex:amadan
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-028
+  gd: Tha gliocas annaibh.
+  en: There is wisdom in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-029
+  gd: Is e amadain a th' annta.
+  en: They are fools.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: amadain
+      itemId: lex:amadan
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-030
+  gd: Tha mathas annta.
+  en: There is goodness in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mathas
+      itemId: lex:mathas
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:proverbs
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-031
+  gd: Tha earbsa aice asam.
+  en: She trusts me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-032
+  gd: Tha earbsa aige asam.
+  en: He trusts me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-033
+  gd: Tha earbsa agam asad.
+  en: I trust you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: agam
+      itemId: form:aig.1sg
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-034
+  gd: Tha mo sheanair moiteil asad.
+  en: My grandfather is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:proverbs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-035
+  gd: Tha earbsa agam às.
+  en: I trust him.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: agam
+      itemId: form:aig.1sg
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-036
+  gd: Tha earbsa aice às.
+  en: She trusts him.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-037
+  gd: Tha earbsa agam aiste.
+  en: I trust her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: agam
+      itemId: form:aig.1sg
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-038
+  gd: Tha earbsa aige aiste.
+  en: He trusts her.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-039
+  gd: Tha earbsa aca asainn.
+  en: They trust us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: aca
+      itemId: form:aig.3pl
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-040
+  gd: Tha mo sheanair moiteil asainn.
+  en: My grandfather is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:proverbs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-041
+  gd: Tha earbsa againn asaibh.
+  en: We trust you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: againn
+      itemId: form:aig.1pl
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-042
+  gd: Tha mo sheanair moiteil asaibh.
+  en: My grandfather is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P
+  tags:
+    - topic:proverbs
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-043
+  gd: Tha earbsa againn asta.
+  en: We trust them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: againn
+      itemId: form:aig.1pl
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-044
+  gd: Tha earbsa agam asta.
+  en: I trust them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: earbsa
+      itemId: lex:earbsa
+    - text: agam
+      itemId: form:aig.1sg
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-as-P
+  tags:
+    - topic:proverbs
+    - prep:aig
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-045
+  gd: Fhuair i gliocas bhuam.
+  en: She got wisdom from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-046
+  gd: Dh'ionnsaich e foighidinn bhuam.
+  en: He learned patience from me.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: e
+      itemId: lex:e
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-047
+  gd: Fhuair mi gliocas bhuat.
+  en: I got wisdom from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-048
+  gd: Dh'ionnsaich mi foighidinn bhuat.
+  en: I learned patience from you.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: mi
+      itemId: lex:mi
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-049
+  gd: Fhuair mi gliocas bhuaithe.
+  en: I got wisdom from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-050
+  gd: Dh'ionnsaich mi foighidinn bhuaithe.
+  en: I learned patience from him.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: mi
+      itemId: lex:mi
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-051
+  gd: Fhuair mi gliocas bhuaipe.
+  en: I got wisdom from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-052
+  gd: Dh'ionnsaich mi foighidinn bhuaipe.
+  en: I learned patience from her.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: mi
+      itemId: lex:mi
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-053
+  gd: Fhuair iad gliocas bhuainn.
+  en: They got wisdom from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-054
+  gd: Dh'ionnsaich iad foighidinn bhuainn.
+  en: They learned patience from us.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: iad
+      itemId: lex:iad
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-055
+  gd: Fhuair sinn gliocas bhuaibh.
+  en: We got wisdom from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-056
+  gd: Dh'ionnsaich sinn foighidinn bhuaibh.
+  en: We learned patience from you.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-057
+  gd: Fhuair sinn gliocas bhuapa.
+  en: We got wisdom from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: gliocas
+      itemId: lex:gliocas
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-058
+  gd: Dh'ionnsaich mi foighidinn bhuapa.
+  en: I learned patience from them.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: mi
+      itemId: lex:mi
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:proverbs
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-059
+  gd: Rinn iad amadan dhìom.
+  en: They made a fool of me.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-060
+  gd: Rinn e amadan dhìom.
+  en: He made a fool of me.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: e
+      itemId: lex:e
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-061
+  gd: Rinn iad amadan dhìot.
+  en: They made a fool of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-062
+  gd: Rinn i amadan dhìot.
+  en: She made a fool of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: i
+      itemId: lex:i
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-063
+  gd: Rinn iad amadan dheth.
+  en: They made a fool of him.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadan
+      itemId: lex:amadan
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-064
+  gd: Rinn iad amadan dhith.
+  en: They made a fool of her.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-065
+  gd: Rinn e amadan dhith.
+  en: He made a fool of her.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: e
+      itemId: lex:e
+    - text: amadan
+      itemId: lex:amadan
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-066
+  gd: Rinn iad amadain dhinn.
+  en: They made fools of us.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadain
+      itemId: lex:amadan
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-067
+  gd: Rinn e amadain dhinn.
+  en: He made fools of us.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: e
+      itemId: lex:e
+    - text: amadain
+      itemId: lex:amadan
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-068
+  gd: Rinn iad amadain dhibh.
+  en: They made fools of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadain
+      itemId: lex:amadan
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-069
+  gd: Rinn i amadain dhibh.
+  en: She made fools of you.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: i
+      itemId: lex:i
+    - text: amadain
+      itemId: lex:amadan
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-070
+  gd: Dh'ionnsaich mi cuid dhiubh.
+  en: I learned some of them.
+  altGd: []
+  tokens:
+    - text: Dh'ionnsaich
+      itemId: lex:ionnsaich
+    - text: mi
+      itemId: lex:mi
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-071
+  gd: Rinn iad amadain dhiubh.
+  en: They made fools of them.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: iad
+      itemId: lex:iad
+    - text: amadain
+      itemId: lex:amadan
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:proverbs
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-072
+  gd: Dh'innis i an fhìrinn dhomh.
+  en: She told me the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-073
+  gd: Thug e urram dhomh.
+  en: He gave me respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: urram
+      itemId: lex:urram
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-074
+  gd: Dh'innis mi an fhìrinn dhut.
+  en: I told you the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-075
+  gd: Thug mi urram dhut.
+  en: I gave you respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: urram
+      itemId: lex:urram
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-076
+  gd: Dh'innis mi an fhìrinn dha.
+  en: I told him the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-077
+  gd: Thug sinn urram dha.
+  en: We gave him respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: urram
+      itemId: lex:urram
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-078
+  gd: Dh'innis e an fhìrinn dhi.
+  en: He told her the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-079
+  gd: Thug iad urram dhi.
+  en: They gave her respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: urram
+      itemId: lex:urram
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-080
+  gd: Dh'innis iad an fhìrinn dhuinn.
+  en: They told us the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: iad
+      itemId: lex:iad
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-081
+  gd: Thug iad urram dhuinn.
+  en: They gave us respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: urram
+      itemId: lex:urram
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-082
+  gd: Dh'innis mi an fhìrinn dhuibh.
+  en: I told you the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-083
+  gd: Thug sinn urram dhuibh.
+  en: We gave you respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: urram
+      itemId: lex:urram
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-084
+  gd: Dh'innis sinn an fhìrinn dhaibh.
+  en: We told them the truth.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: sinn
+      itemId: lex:sinn
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-085
+  gd: Thug mi urram dhaibh.
+  en: I gave them respect.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: urram
+      itemId: lex:urram
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:proverbs
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-086
+  gd: Is fheàrr leat an fhìrinn.
+  en: You prefer the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leat
+      itemId: form:le.2sg
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-087
+  gd: Is fheàrr leat foighidinn.
+  en: You prefer patience.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leat
+      itemId: form:le.2sg
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-088
+  gd: Is fheàrr leis an fhìrinn.
+  en: He prefers the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-089
+  gd: Is fheàrr leatha an fhìrinn.
+  en: She prefers the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-090
+  gd: Is fheàrr leatha foighidinn.
+  en: She prefers patience.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-091
+  gd: Is fheàrr leinn an fhìrinn.
+  en: We prefer the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leinn
+      itemId: form:le.1pl
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-092
+  gd: Is fheàrr leinn foighidinn.
+  en: We prefer patience.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leinn
+      itemId: form:le.1pl
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-093
+  gd: Is fheàrr leibh an fhìrinn.
+  en: You prefer the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leibh
+      itemId: form:le.2pl
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-094
+  gd: Is fheàrr leibh foighidinn.
+  en: You prefer patience.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leibh
+      itemId: form:le.2pl
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-095
+  gd: Is fheàrr leotha an fhìrinn.
+  en: They prefer the truth.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leotha
+      itemId: form:le.3pl
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-096
+  gd: Is fheàrr leotha foighidinn.
+  en: They prefer patience.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fheàrr
+      itemId: lex:fhearr
+    - text: leotha
+      itemId: form:le.3pl
+    - text: foighidinn
+      itemId: lex:foighidinn
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:proverbs
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-097
+  gd: Dh'innis e breug umam.
+  en: He told a lie about me.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-098
+  gd: Dh'innis i an fhìrinn umam.
+  en: She told the truth about me.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-099
+  gd: Dh'innis e breug umad.
+  en: He told a lie about you.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-100
+  gd: Dh'innis i an fhìrinn umad.
+  en: She told the truth about you.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-101
+  gd: Dh'innis i breug uime.
+  en: She told a lie about him.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: i
+      itemId: lex:i
+    - text: breug
+      itemId: lex:breug
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-102
+  gd: Dh'innis mi an fhìrinn uime.
+  en: I told the truth about him.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-103
+  gd: Dh'innis e breug uimpe.
+  en: He told a lie about her.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-104
+  gd: Dh'innis mi an fhìrinn uimpe.
+  en: I told the truth about her.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-105
+  gd: Dh'innis iad breug umainn.
+  en: They told a lie about us.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: iad
+      itemId: lex:iad
+    - text: breug
+      itemId: lex:breug
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-106
+  gd: Dh'innis i an fhìrinn umainn.
+  en: She told the truth about us.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-107
+  gd: Dh'innis iad breug umaibh.
+  en: They told a lie about you.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: iad
+      itemId: lex:iad
+    - text: breug
+      itemId: lex:breug
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-108
+  gd: Dh'innis mi an fhìrinn umaibh.
+  en: I told the truth about you.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-109
+  gd: Dh'innis e breug umpa.
+  en: He told a lie about them.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: e
+      itemId: lex:e
+    - text: breug
+      itemId: lex:breug
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-110
+  gd: Dh'innis sinn an fhìrinn umpa.
+  en: We told the truth about them.
+  altGd: []
+  tokens:
+    - text: Dh'innis
+      itemId: lex:innis
+    - text: sinn
+      itemId: lex:sinn
+    - text: an
+      itemId: lex:an
+    - text: fhìrinn
+      itemId: lex:firinn
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-mu-P
+  tags:
+    - topic:proverbs
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-111
+  gd: Bhruidhinn mo sheanair rium.
+  en: My grandfather spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-112
+  gd: Bha mo sheanair coibhneil rium.
+  en: My grandfather was kind to me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: bha-X-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-113
+  gd: Bha mo sheanair coibhneil riut.
+  en: My grandfather was kind to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: mo
+      itemId: lex:mo
+    - text: sheanair
+      itemId: lex:seanair
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: bha-X-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-114
+  gd: Bhruidhinn am bodach ris.
+  en: The old man spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-115
+  gd: Bha am bodach coibhneil ris.
+  en: The old man was kind to him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-116
+  gd: Bhruidhinn am bodach rithe.
+  en: The old man spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-117
+  gd: Bha am bodach coibhneil rithe.
+  en: The old man was kind to her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-118
+  gd: Bhruidhinn am bodach ruinn.
+  en: The old man spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-119
+  gd: Bha am bodach coibhneil ruinn.
+  en: The old man was kind to us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-120
+  gd: Bhruidhinn am bodach ribh.
+  en: The old man spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-121
+  gd: Bha am bodach coibhneil ribh.
+  en: The old man was kind to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-122
+  gd: Bhruidhinn am bodach riutha.
+  en: The old man spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-proverbs-123
+  gd: Bha am bodach coibhneil riutha.
+  en: The old man was kind to them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: am
+      itemId: lex:an
+    - text: bodach
+      itemId: lex:bodach
+    - text: coibhneil
+      itemId: lex:coibhneil
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:proverbs
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
