@@ -589,6 +589,20 @@ _Skill and hook proposals now wait for a tally of 5, not 3._
 
 - **Status:** adopted
 
+### skill-snippet-shell-quoting
+
+_The first wave run under the new `write-sentences` skill hit a bug in the skill itself._
+
+- **Type:** mistake
+
+- **Seen in:** #94, #95
+
+- **Detail:** The audit snippet was written as `node -e '…'`, and the token list inside it contains `a'`, which ends the single-quoted shell string. The command failed with "unexpected EOF". The skill had been written from snippets that were run from heredocs, and was never run as written. The same session's Python edit then failed because the skill text contained the heredoc's own `EOF` delimiter.
+
+- **Resolution:** The skill now uses `node - <<'JS'`. Before committing a skill, run each of its commands exactly as written. Choose heredoc delimiters that can't appear in the body. Also recorded in the skill: `fàilte` has only a phrase lexeme (`lex:phrase-failte`), so `cuir fàilte air` links to it, which is expected until a noun entry exists.
+
+- **Status:** resolved
+
 ### strip-cue-promised-a-drag
 
 - **Type:** mistake
@@ -636,7 +650,7 @@ _Content PRs must commit the regenerated `src/content/generated/`._
 
 - **Type:** mistake
 
-- **Seen in:** #29, #80, #87, #89, #92 (regenerated in the same PR, so CI passed first time)
+- **Seen in:** #29, #80, #87, #89, #92, #95, #96 (regenerated in the same PR, so CI passed first time)
 
 - **Detail:** CI runs `npm run content` and fails if `src/content/generated` differs. A data-only PR (W1-I) added tartans without regenerating, so CI went red. That folder is outside a data task's Owns paths.
 
