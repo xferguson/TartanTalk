@@ -289,6 +289,20 @@ _Real setts were blocked on licences, so UI work waited._
 
 - **Status:** resolved
 
+### attested-links-hide-pronominal-forms
+
+_Existing sentences link `ris` and `leis` only to the bare preposition, even where they mean "to him" and "with him"._
+
+- **Type:** issue
+
+- **Seen in:** #87
+
+- **Detail:** A linker that trusts existing token links first never offered `form:ri.3sg-m` or `form:le.3sg-m`, so new sentences would have repeated the mislink. A position rule ("a word follows, so it's the bare preposition") was also wrong for `Is toigh leis i` and `Is fuath leis eud`, where the word after the form is the object of the liking, not of the preposition.
+
+- **Resolution:** `scripts/link-sentences.ts` now joins exact lexicon spellings to attested links, and picks the bare preposition only before an article, noun, numeral or possessive. `is toigh / is fuath le` + noun needs an explicit `{form:…}` override. Existing mislinks in older sentence files are not yet fixed; that belongs to a content review pass.
+
+- **Status:** open
+
 ### autofocus-once-per-card
 
 _Autofocusing a typed answer field must not re-grab focus on re-render, or it hijacks keyboard switching._
@@ -359,6 +373,20 @@ _What the learner already knows must be checked wherever an exercise singles out
 - **Resolution:** Spec B13 (task W3-H): bands keep their size, the detail scarf becomes a draggable window with edge fades and off-screen moth markers, and the strips show their newest end. Any progress visual needs a spec for what happens after it is full, not only the empty and part-woven states.
 
 - **Status:** open
+
+### merged-branch-push-rejected
+
+_After a squash merge, the next push to the same session branch was rejected._
+
+- **Type:** difficulty
+
+- **Seen in:** #87
+
+- **Detail:** The branch was restarted from `main` after its docs PR (#86) squash-merged, but the remote branch still held the pre-squash commit, so the push was non-fast-forward. Force-with-lease was refused by the session's permission check.
+
+- **Resolution:** `git fetch origin <branch> && git merge --no-edit FETCH_HEAD`, then push. The merged commit adds no diff against `main`, and the squash merge of the next PR hides it.
+
+- **Status:** resolved
 
 ### moth-hidden-by-canvas-edge-or-fade
 
@@ -578,11 +606,11 @@ _Tartan Dictionary data has an NC-ND upstream and no stated licence._
 
 - **Tally:** 2
 
-- **Seen in:** #36, #80
+- **Seen in:** #36, #80, #87
 
 - **Detail:** Hand-writing token lists for 48 sentences is error-prone. A throwaway script that takes plain Gaelic text, looks each word up in the lexeme and form YAML by surface form, and fails on any word that is missing or ambiguous (for example `air`, `ann`, which are both a lexeme and a 3sg-m form) caught every link problem before `npm run content` ran.
 
-- **Resolution:** For future sentence batches, keep the script outside the repo (scratchpad), use `word|id` overrides for ambiguous surface forms, and map lenited forms to their base lexeme explicitly. A corpus lookup was not possible in this session, so every sentence is `review: generated`.
+- **Resolution:** For future sentence batches, keep the script outside the repo (scratchpad), use `word|id` overrides for ambiguous surface forms, and map lenited forms to their base lexeme explicitly. A corpus lookup was not possible in this session, so every sentence is `review: generated`. **Update (#87):** the third rewrite of this throwaway script led to committing it as `npm run link-sentences` (`scripts/link-sentences.ts`, tested). It learns links from existing sentences, removes lenition and t-/h-/n- prefixes, and takes `word{id}` overrides. Use it rather than writing another. `npm run coverage` shows which topic × form cells still need sentences.
 
 - **Status:** open
 
@@ -592,7 +620,7 @@ _Content PRs must commit the regenerated `src/content/generated/`._
 
 - **Type:** mistake
 
-- **Seen in:** #29, #80 (regenerated in the same PR, so CI passed first time)
+- **Seen in:** #29, #80, #87 (regenerated in the same PR, so CI passed first time)
 
 - **Detail:** CI runs `npm run content` and fails if `src/content/generated` differs. A data-only PR (W1-I) added tartans without regenerating, so CI went red. That folder is outside a data task's Owns paths.
 
