@@ -6,6 +6,7 @@
   lexemeId: lex:ri
   gd: "rium"
   en: "to me"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 1sg
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -15,6 +16,7 @@
   lexemeId: lex:ri
   gd: "riut"
   en: "to you"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 2sg
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -24,6 +26,7 @@
   lexemeId: lex:ri
   gd: "ris"
   en: "to him"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 3sg-m
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -33,6 +36,7 @@
   lexemeId: lex:ri
   gd: "rithe"
   en: "to her"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 3sg-f
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -42,6 +46,7 @@
   lexemeId: lex:ri
   gd: "ruinn"
   en: "to us"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 1pl
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -51,6 +56,7 @@
   lexemeId: lex:ri
   gd: "ribh"
   en: "to you (plural or formal)"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 2pl
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -60,6 +66,7 @@
   lexemeId: lex:ri
   gd: "riutha"
   en: "to them"
+  cue: "speaking, listening, waiting, or against (talk to, listen to)"
   person: 3pl
   tags: [prep:ri, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }

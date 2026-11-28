@@ -8586,6 +8586,7 @@
     "en": "to, for",
     "pos": "preposition",
     "freqRank": 12,
+    "cue": "giving, showing, belonging, or for (give to, show to)",
     "tags": [
       "pos:preposition",
       "prep:do",
@@ -19492,6 +19493,7 @@
     "en": "to, against",
     "pos": "preposition",
     "freqRank": 18,
+    "cue": "speaking, listening, waiting, or against (talk to, listen to)",
     "tags": [
       "pos:preposition",
       "prep:ri",

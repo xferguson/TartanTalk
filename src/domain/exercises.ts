@@ -54,6 +54,8 @@ export interface ProduceExercise {
   prompt: string; // English
   answer: string;
   altAnswers: string[];
+  /** Only on bare words and forms: tells apart items that share an English gloss. */
+  cue?: string;
 }
 
 export type Exercise = RecogniseExercise | ClozeExercise | ProduceExercise;
@@ -181,5 +183,7 @@ export function buildProduce(item: LearnableItem): ProduceExercise {
     prompt: item.en,
     answer: item.gd,
     altAnswers: item.kind === 'sentence' ? [...item.altGd] : [],
+    // A sentence is its own clue: the learner should pick the preposition from the context.
+    ...(item.kind !== 'sentence' && item.cue ? { cue: item.cue } : {}),
   };
 }

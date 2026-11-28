@@ -269,6 +269,7 @@ function Session({ scarfId, store, database, items: injected, now }: Omit<Requir
         {ex.type === 'produce' && (
           <>
             <p className={styles.prompt}>{ex.prompt}</p>
+            {ex.cue && <p className={styles.muted}>{ex.cue}</p>}
             <form
               className={styles.produce}
               onSubmit={(e) => {

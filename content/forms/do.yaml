@@ -6,6 +6,7 @@
   lexemeId: lex:do
   gd: "dhomh"
   en: "to me"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 1sg
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -15,6 +16,7 @@
   lexemeId: lex:do
   gd: "dhut"
   en: "to you"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 2sg
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -24,6 +26,7 @@
   lexemeId: lex:do
   gd: "dha"
   en: "to him"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 3sg-m
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -33,6 +36,7 @@
   lexemeId: lex:do
   gd: "dhi"
   en: "to her"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 3sg-f
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -42,6 +46,7 @@
   lexemeId: lex:do
   gd: "dhuinn"
   en: "to us"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 1pl
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -51,6 +56,7 @@
   lexemeId: lex:do
   gd: "dhuibh"
   en: "to you (plural or formal)"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 2pl
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
@@ -60,6 +66,7 @@
   lexemeId: lex:do
   gd: "dhaibh"
   en: "to them"
+  cue: "giving, showing, belonging, or for (give to, show to)"
   person: 3pl
   tags: [prep:do, grammar:pronominal-preposition]
   source: { ref: "Claude draft from general Gàidhlig knowledge; cross-check against Am Faclair Beag and Learn Gaelic (LearnGaelic.scot)", licence: "CC BY-SA 4.0", url: "https://www.faclair.com" }
