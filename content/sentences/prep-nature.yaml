@@ -1,0 +1,3546 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-nature-001
+  gd: Tha gàrradh beag agam.
+  en: I have a small garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: beag
+      itemId: lex:beag
+    - text: agam
+      itemId: form:aig.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-002
+  gd: Tha gàrradh agad.
+  en: You have a garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-003
+  gd: Tha craobh mhòr agad.
+  en: You have a big tree.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: craobh
+      itemId: lex:craobh
+    - text: mhòr
+      itemId: lex:mor
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-004
+  gd: Tha gàrradh àlainn aige.
+  en: He has a beautiful garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: àlainn
+      itemId: lex:alainn
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-005
+  gd: Tha flùraichean aige.
+  en: He has flowers.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: flùraichean
+      itemId: lex:flur
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-006
+  gd: Tha gàrradh aice.
+  en: She has a garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-007
+  gd: Tha ròs aice.
+  en: She has a rose.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ròs
+      itemId: lex:ros
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-008
+  gd: Tha gàrradh againn.
+  en: We have a garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-009
+  gd: Tha craobhan againn.
+  en: We have trees.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: craobhan
+      itemId: lex:craobh
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-010
+  gd: Tha craobh mhòr agaibh.
+  en: You have a big tree.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: craobh
+      itemId: lex:craobh
+    - text: mhòr
+      itemId: lex:mor
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-011
+  gd: Tha gàrradh àlainn agaibh.
+  en: You have a beautiful garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: àlainn
+      itemId: lex:alainn
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-012
+  gd: Tha gàrradh mòr aca.
+  en: They have a big garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gàrradh
+      itemId: lex:garradh
+    - text: mòr
+      itemId: lex:mor
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-013
+  gd: Tha flùraichean aca.
+  en: They have flowers.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: flùraichean
+      itemId: lex:flur
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:nature
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-014
+  gd: Bha a' ghrian a' deàrrsadh orm.
+  en: The sun was shining on me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-015
+  gd: Thuit duilleag orm.
+  en: A leaf fell on me.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleag
+      itemId: lex:duilleag
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-016
+  gd: Bha a' ghrian a' deàrrsadh ort.
+  en: The sun was shining on you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-017
+  gd: Thuit duilleag ort.
+  en: A leaf fell on you.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleag
+      itemId: lex:duilleag
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-018
+  gd: Bha a' ghrian a' deàrrsadh air.
+  en: The sun was shining on him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-019
+  gd: Thuit duilleag air.
+  en: A leaf fell on him.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleag
+      itemId: lex:duilleag
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-020
+  gd: Bha a' ghrian a' deàrrsadh oirre.
+  en: The sun was shining on her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-021
+  gd: Thuit duilleag oirre.
+  en: A leaf fell on her.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleag
+      itemId: lex:duilleag
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-022
+  gd: Bha a' ghrian a' deàrrsadh oirnn.
+  en: The sun was shining on us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-023
+  gd: Thuit duilleagan oirnn.
+  en: Leaves fell on us.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleagan
+      itemId: lex:duilleag
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-024
+  gd: Bha a' ghrian a' deàrrsadh oirbh.
+  en: The sun was shining on you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-025
+  gd: Thuit duilleagan oirbh.
+  en: Leaves fell on you.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleagan
+      itemId: lex:duilleag
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-026
+  gd: Bha a' ghrian a' deàrrsadh orra.
+  en: The sun was shining on them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: a'
+      itemId: lex:ag
+    - text: deàrrsadh
+      itemId: lex:dearrs
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-X-V-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-027
+  gd: Thuit duilleagan orra.
+  en: Leaves fell on them.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: duilleagan
+      itemId: lex:duilleag
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:nature
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-028
+  gd: Tha gràdh do nàdar annam.
+  en: There is a love of nature in me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: nàdar
+      itemId: lex:nadar
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:nature
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-029
+  gd: Is e creutair beag a th' annam.
+  en: I am a small creature.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: creutair
+      itemId: lex:creutair
+    - text: beag
+      itemId: lex:beag
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-030
+  gd: Tha gràdh do nàdar annad.
+  en: There is a love of nature in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: nàdar
+      itemId: lex:nadar
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:nature
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-031
+  gd: Is e creutair fiadhaich a th' annad.
+  en: You are a wild creature.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: creutair
+      itemId: lex:creutair
+    - text: fiadhaich
+      itemId: lex:fiadhaich
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-032
+  gd: Tha meas innte.
+  en: There is fruit on it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: meas
+      itemId: lex:meas
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-033
+  gd: Tha mòran dhuilleagan innte.
+  en: There are many leaves on it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mòran
+      itemId: lex:moran
+    - text: dhuilleagan
+      itemId: lex:duilleag
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-N-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-034
+  gd: Tha gràdh do nàdar annainn.
+  en: There is a love of nature in us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: nàdar
+      itemId: lex:nadar
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:nature
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-035
+  gd: Is e creutairean a th' annainn.
+  en: We are creatures.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: creutairean
+      itemId: lex:creutair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-036
+  gd: Tha gràdh do nàdar annaibh.
+  en: There is a love of nature in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: nàdar
+      itemId: lex:nadar
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:nature
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-037
+  gd: Is e creutairean a th' annaibh.
+  en: You are creatures.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: creutairean
+      itemId: lex:creutair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-038
+  gd: Tha meas annta.
+  en: There is fruit on them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: meas
+      itemId: lex:meas
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-039
+  gd: Tha sìol annta.
+  en: There are seeds in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: sìol
+      itemId: lex:siol
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:nature
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-040
+  gd: Chaidh am fuachd asam anns a' ghrian.
+  en: The cold went out of me in the sun.
+  altGd: []
+  tokens:
+    - text: Chaidh
+      itemId: lex:rach
+    - text: am
+      itemId: lex:an
+    - text: fuachd
+      itemId: lex:fuachd
+    - text: asam
+      itemId: form:as.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: .
+      itemId: null
+  pattern: V-art-N-as-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-041
+  gd: Thug a' ghaoth an ad asam.
+  en: The wind took the hat off me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: an
+      itemId: lex:an
+    - text: ad
+      itemId: lex:ad
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-042
+  gd: Chaidh am fuachd asad anns a' ghrian.
+  en: The cold went out of you in the sun.
+  altGd: []
+  tokens:
+    - text: Chaidh
+      itemId: lex:rach
+    - text: am
+      itemId: lex:an
+    - text: fuachd
+      itemId: lex:fuachd
+    - text: asad
+      itemId: form:as.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: .
+      itemId: null
+  pattern: V-art-N-as-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-043
+  gd: Thug a' ghaoth an ad asad.
+  en: The wind took the hat off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: an
+      itemId: lex:an
+    - text: ad
+      itemId: lex:ad
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-044
+  gd: Dh'fhàs craobh às.
+  en: A tree grew out of it.
+  altGd: []
+  tokens:
+    - text: Dh'fhàs
+      itemId: lex:fas
+    - text: craobh
+      itemId: lex:craobh
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-045
+  gd: Dh'fhàs flùr às.
+  en: A flower grew out of it.
+  altGd: []
+  tokens:
+    - text: Dh'fhàs
+      itemId: lex:fas
+    - text: flùr
+      itemId: lex:flur
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-046
+  gd: Dh'fhàs flùraichean aiste.
+  en: Flowers grew out of it.
+  altGd: []
+  tokens:
+    - text: Dh'fhàs
+      itemId: lex:fas
+    - text: flùraichean
+      itemId: lex:flur
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-047
+  gd: Thàinig uisge aiste.
+  en: Water came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: uisge
+      itemId: lex:uisge
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-048
+  gd: Chaidh am fuachd asainn anns a' ghrian.
+  en: The cold went out of us in the sun.
+  altGd: []
+  tokens:
+    - text: Chaidh
+      itemId: lex:rach
+    - text: am
+      itemId: lex:an
+    - text: fuachd
+      itemId: lex:fuachd
+    - text: asainn
+      itemId: form:as.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: .
+      itemId: null
+  pattern: V-art-N-as-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-049
+  gd: Thug a' ghaoth na h-adan asainn.
+  en: The wind took the hats off us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: na
+      itemId: lex:na
+    - text: h-adan
+      itemId: lex:ad
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-050
+  gd: Chaidh am fuachd asaibh anns a' ghrian.
+  en: The cold went out of you in the sun.
+  altGd: []
+  tokens:
+    - text: Chaidh
+      itemId: lex:rach
+    - text: am
+      itemId: lex:an
+    - text: fuachd
+      itemId: lex:fuachd
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghrian
+      itemId: lex:grian
+    - text: .
+      itemId: null
+  pattern: V-art-N-as-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-051
+  gd: Thug a' ghaoth na h-adan asaibh.
+  en: The wind took the hats off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: na
+      itemId: lex:na
+    - text: h-adan
+      itemId: lex:ad
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-052
+  gd: Dh'fhàs craobhan asta.
+  en: Trees grew out of them.
+  altGd: []
+  tokens:
+    - text: Dh'fhàs
+      itemId: lex:fas
+    - text: craobhan
+      itemId: lex:craobh
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-053
+  gd: Dh'fhàs flùraichean asta.
+  en: Flowers grew out of them.
+  altGd: []
+  tokens:
+    - text: Dh'fhàs
+      itemId: lex:fas
+    - text: flùraichean
+      itemId: lex:flur
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:nature
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-054
+  gd: Fhuair i flùr bhuam.
+  en: She got a flower from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: i
+      itemId: lex:i
+    - text: flùr
+      itemId: lex:flur
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-055
+  gd: Fhuair e ròs bhuam.
+  en: He got a rose from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: e
+      itemId: lex:e
+    - text: ròs
+      itemId: lex:ros
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-056
+  gd: Fhuair mi flùr bhuat.
+  en: I got a flower from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: flùr
+      itemId: lex:flur
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-057
+  gd: Fhuair mi sìol bhuat.
+  en: I got seed from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: sìol
+      itemId: lex:siol
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-058
+  gd: Fhuair mi flùr bhuaithe.
+  en: I got a flower from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: flùr
+      itemId: lex:flur
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-059
+  gd: Fhuair sinn sìol bhuaithe.
+  en: We got seed from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: sìol
+      itemId: lex:siol
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-060
+  gd: Fhuair mi ròs bhuaipe.
+  en: I got a rose from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: ròs
+      itemId: lex:ros
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-061
+  gd: Fhuair sinn meas bhuaipe.
+  en: We got fruit from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: meas
+      itemId: lex:meas
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-062
+  gd: Fhuair iad flùraichean bhuainn.
+  en: They got flowers from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: flùraichean
+      itemId: lex:flur
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-063
+  gd: Fhuair iad meas bhuainn.
+  en: They got fruit from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: meas
+      itemId: lex:meas
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-064
+  gd: Fhuair sinn sìol bhuaibh.
+  en: We got seed from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: sìol
+      itemId: lex:siol
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-065
+  gd: Fhuair mi meas bhuaibh.
+  en: I got fruit from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: meas
+      itemId: lex:meas
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-066
+  gd: Fhuair sinn flùraichean bhuapa.
+  en: We got flowers from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: flùraichean
+      itemId: lex:flur
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-067
+  gd: Fhuair mi sìol bhuapa.
+  en: I got seed from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: sìol
+      itemId: lex:siol
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:nature
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-068
+  gd: Nigh mi am poll dhìom.
+  en: I washed the mud off me.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: mi
+      itemId: lex:mi
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-069
+  gd: Thug a' ghaoth an ad dhìom.
+  en: The wind blew the hat off me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: an
+      itemId: lex:an
+    - text: ad
+      itemId: lex:ad
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-070
+  gd: Nigh am poll dhìot!
+  en: Wash the mud off you!
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: "!"
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-071
+  gd: Thug a' ghaoth an ad dhìot.
+  en: The wind blew the hat off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: an
+      itemId: lex:an
+    - text: ad
+      itemId: lex:ad
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-072
+  gd: Thug mi duilleag dheth.
+  en: I took a leaf off it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: duilleag
+      itemId: lex:duilleag
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-073
+  gd: Nigh e am poll dheth.
+  en: He washed the mud off him.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: e
+      itemId: lex:e
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-074
+  gd: Thug i flùr dhith.
+  en: She picked a flower off it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: flùr
+      itemId: lex:flur
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-075
+  gd: Nigh i am poll dhith.
+  en: She washed the mud off her.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: i
+      itemId: lex:i
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-076
+  gd: Nigh sinn am poll dhinn.
+  en: We washed the mud off us.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-077
+  gd: Thug a' ghaoth na h-adan dhinn.
+  en: The wind blew the hats off us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: na
+      itemId: lex:na
+    - text: h-adan
+      itemId: lex:ad
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-078
+  gd: Nigh sibh am poll dhibh.
+  en: You washed the mud off you.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: sibh
+      itemId: lex:sibh
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-079
+  gd: Thug a' ghaoth na h-adan dhibh.
+  en: The wind blew the hats off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: ghaoth
+      itemId: lex:gaoth
+    - text: na
+      itemId: lex:na
+    - text: h-adan
+      itemId: lex:ad
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-080
+  gd: Dh'ith sinn cuid dhiubh.
+  en: We ate some of them.
+  altGd: []
+  tokens:
+    - text: Dh'ith
+      itemId: lex:ith
+    - text: sinn
+      itemId: lex:sinn
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-081
+  gd: Nigh iad am poll dhiubh.
+  en: They washed the mud off them.
+  altGd: []
+  tokens:
+    - text: Nigh
+      itemId: lex:nigh
+    - text: iad
+      itemId: lex:iad
+    - text: am
+      itemId: lex:an
+    - text: poll
+      itemId: lex:poll
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:nature
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-082
+  gd: Thug e ròs dhomh.
+  en: He gave me a rose.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: ròs
+      itemId: lex:ros
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-083
+  gd: Thug i meas dhomh.
+  en: She gave me fruit.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: meas
+      itemId: lex:meas
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-084
+  gd: Thug mi ròs dhut.
+  en: I gave you a rose.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: ròs
+      itemId: lex:ros
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-085
+  gd: Thug mi meas dhut.
+  en: I gave you fruit.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: meas
+      itemId: lex:meas
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-086
+  gd: Thug mi flùr dha.
+  en: I gave him a flower.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: flùr
+      itemId: lex:flur
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-087
+  gd: Thug i sìol dha.
+  en: She gave him seed.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: sìol
+      itemId: lex:siol
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-088
+  gd: Thug mi flùr dhi.
+  en: I gave her a flower.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: flùr
+      itemId: lex:flur
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-089
+  gd: Thug e meas dhi.
+  en: He gave her fruit.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: meas
+      itemId: lex:meas
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-090
+  gd: Thug iad flùraichean dhuinn.
+  en: They gave us flowers.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: flùraichean
+      itemId: lex:flur
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-091
+  gd: Thug iad sìol dhuinn.
+  en: They gave us seed.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: sìol
+      itemId: lex:siol
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-092
+  gd: Thug mi ròs dhuibh.
+  en: I gave you a rose.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: ròs
+      itemId: lex:ros
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-093
+  gd: Thug sinn meas dhuibh.
+  en: We gave you fruit.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: meas
+      itemId: lex:meas
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-094
+  gd: Thug sinn flùraichean dhaibh.
+  en: We gave them flowers.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: flùraichean
+      itemId: lex:flur
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-095
+  gd: Thug mi sìol dhaibh.
+  en: I gave them seed.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: sìol
+      itemId: lex:siol
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:nature
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-096
+  gd: Is toigh leat a' choille.
+  en: You like the forest.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-097
+  gd: Is fuath leat poll.
+  en: You hate mud.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leat
+      itemId: form:le.2sg
+    - text: poll
+      itemId: lex:poll
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-098
+  gd: Is toigh leis fraoch.
+  en: He likes heather.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: fraoch
+      itemId: lex:fraoch
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-099
+  gd: Is toigh leis a' ghealach.
+  en: He likes the moon.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: a'
+      itemId: lex:an
+    - text: ghealach
+      itemId: lex:gealach
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-100
+  gd: Is toigh leatha ròsan.
+  en: She likes roses.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: ròsan
+      itemId: lex:ros
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-101
+  gd: Is toigh leatha an t-earrach.
+  en: She likes spring.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: an
+      itemId: lex:an
+    - text: t-earrach
+      itemId: lex:earrach
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-102
+  gd: Is toigh leinn an samhradh.
+  en: We like summer.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: an
+      itemId: lex:an
+    - text: samhradh
+      itemId: lex:samhradh
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-103
+  gd: Is toigh leinn a' choille.
+  en: We like the forest.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-104
+  gd: Is toigh leibh am foghar.
+  en: You like autumn.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: am
+      itemId: lex:an
+    - text: foghar
+      itemId: lex:foghar
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-105
+  gd: Is fuath leibh an geamhradh.
+  en: You hate winter.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leibh
+      itemId: form:le.2pl
+    - text: an
+      itemId: lex:an
+    - text: geamhradh
+      itemId: lex:geamhradh
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-106
+  gd: Is toigh leotha flùraichean.
+  en: They like flowers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: flùraichean
+      itemId: lex:flur
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-107
+  gd: Is toigh leotha an tràigh.
+  en: They like the beach.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: an
+      itemId: lex:an
+    - text: tràigh
+      itemId: lex:traigh
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-art-N
+  tags:
+    - topic:nature
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-108
+  gd: Bha dragh oirre umam anns a' choille.
+  en: She was worried about me in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: umam
+      itemId: form:mu.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-109
+  gd: Bha iomagain air mo mhàthair umam aig an abhainn.
+  en: My mother was worried about me at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: air
+      itemId: lex:air
+    - text: mo
+      itemId: lex:mo
+    - text: mhàthair
+      itemId: lex:mathair
+    - text: umam
+      itemId: form:mu.1sg
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-X-N-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-110
+  gd: Bha dragh orm umad anns a' choille.
+  en: I was worried about you in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orm
+      itemId: form:air.1sg
+    - text: umad
+      itemId: form:mu.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-111
+  gd: Bha iomagain oirnn umad aig an abhainn.
+  en: We were worried about you at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umad
+      itemId: form:mu.2sg
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-112
+  gd: Bha dragh oirre uime anns a' choille.
+  en: She was worried about him in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-113
+  gd: Bha iomagain orm uime aig an abhainn.
+  en: I was worried about him at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-114
+  gd: Bha dragh orm uimpe anns a' choille.
+  en: I was worried about her in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orm
+      itemId: form:air.1sg
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-115
+  gd: Bha iomagain air uimpe aig an abhainn.
+  en: He was worried about her at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: air
+      itemId: form:air.3sg-m
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-116
+  gd: Bha dragh orra umainn anns a' choille.
+  en: They were worried about us in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: orra
+      itemId: form:air.3pl
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-117
+  gd: Bha iomagain oirre umainn aig an abhainn.
+  en: She was worried about us at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-118
+  gd: Bha dragh oirnn umaibh anns a' choille.
+  en: We were worried about you in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-119
+  gd: Bha iomagain orm umaibh aig an abhainn.
+  en: I was worried about you at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-120
+  gd: Bha dragh oirnn umpa anns a' choille.
+  en: We were worried about them in the forest.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-121
+  gd: Bha iomagain orm umpa aig an abhainn.
+  en: I was worried about them at the river.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: iomagain
+      itemId: lex:iomagain
+    - text: orm
+      itemId: form:air.1sg
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: abhainn
+      itemId: lex:abhainn
+    - text: .
+      itemId: null
+  pattern: bha-N-air-P-mu-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:air
+    - prep:mu
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-122
+  gd: Choisich i còmhla rium anns a' choille.
+  en: She walked with me in the forest.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: i
+      itemId: lex:i
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rium
+      itemId: form:ri.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-123
+  gd: Bhruidhinn e rium anns a' ghàrradh.
+  en: He spoke to me in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: e
+      itemId: lex:e
+    - text: rium
+      itemId: form:ri.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-124
+  gd: Choisich mi còmhla riut aig an tràigh.
+  en: I walked with you on the beach.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riut
+      itemId: form:ri.2sg
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: tràigh
+      itemId: lex:traigh
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-125
+  gd: Bhruidhinn mi riut anns a' ghàrradh.
+  en: I spoke to you in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: mi
+      itemId: lex:mi
+    - text: riut
+      itemId: form:ri.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-126
+  gd: Choisich mi còmhla ris anns a' choille.
+  en: I walked with him in the forest.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-127
+  gd: Bhruidhinn i ris anns a' ghàrradh.
+  en: She spoke to him in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: i
+      itemId: lex:i
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-128
+  gd: Choisich mi còmhla rithe aig an tràigh.
+  en: I walked with her on the beach.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: mi
+      itemId: lex:mi
+    - text: còmhla
+      itemId: lex:comhla
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: tràigh
+      itemId: lex:traigh
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-129
+  gd: Bhruidhinn e rithe anns a' ghàrradh.
+  en: He spoke to her in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: e
+      itemId: lex:e
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-130
+  gd: Choisich iad còmhla ruinn anns a' choille.
+  en: They walked with us in the forest.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: iad
+      itemId: lex:iad
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-131
+  gd: Bhruidhinn i ruinn anns a' ghàrradh.
+  en: She spoke to us in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: i
+      itemId: lex:i
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-132
+  gd: Choisich sinn còmhla ribh aig an tràigh.
+  en: We walked with you on the beach.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: aig
+      itemId: lex:aig
+    - text: an
+      itemId: lex:an
+    - text: tràigh
+      itemId: lex:traigh
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-aig-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-133
+  gd: Bhruidhinn mi ribh anns a' ghàrradh.
+  en: I spoke to you in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: mi
+      itemId: lex:mi
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-134
+  gd: Choisich sinn còmhla riutha anns a' choille.
+  en: We walked with them in the forest.
+  altGd: []
+  tokens:
+    - text: Choisich
+      itemId: lex:coisich
+    - text: sinn
+      itemId: lex:sinn
+    - text: còmhla
+      itemId: lex:comhla
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: choille
+      itemId: lex:coille
+    - text: .
+      itemId: null
+  pattern: V-X-ADV-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-nature-135
+  gd: Bhruidhinn e riutha anns a' ghàrradh.
+  en: He spoke to them in the garden.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: e
+      itemId: lex:e
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: V-X-ri-P-ann-art-N
+  tags:
+    - topic:nature
+    - prep:ri
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
