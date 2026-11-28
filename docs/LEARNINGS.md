@@ -295,11 +295,11 @@ _Existing sentences link `ris` and `leis` only to the bare preposition, even whe
 
 - **Type:** issue
 
-- **Seen in:** #87
+- **Seen in:** #87, #89
 
 - **Detail:** A linker that trusts existing token links first never offered `form:ri.3sg-m` or `form:le.3sg-m`, so new sentences would have repeated the mislink. A position rule ("a word follows, so it's the bare preposition") was also wrong for `Is toigh leis i` and `Is fuath leis eud`, where the word after the form is the object of the liking, not of the preposition.
 
-- **Resolution:** `scripts/link-sentences.ts` now joins exact lexicon spellings to attested links, and picks the bare preposition only before an article, noun, numeral or possessive. `is toigh / is fuath le` + noun needs an explicit `{form:…}` override. Existing mislinks in older sentence files are not yet fixed; that belongs to a content review pass.
+- **Resolution:** `scripts/link-sentences.ts` now joins exact lexicon spellings to attested links, and picks the bare preposition only before an article, noun, numeral or possessive. `is toigh / is fuath le` + noun needs an explicit `{form:…}` override. **#89:** the rule looked only at the next word's first reading, so in `dragh air a' chòcaire` it saw `a'` as the verbal particle and took `air` as "on him". It now checks every reading. `air a seanmhair` still needs `air{lex:air}`, because `a` is both "her" and the particle in `a bhith`. After each batch, list every form-or-preposition spelling with the word that follows it, and read that list. Existing mislinks in older sentence files are not yet fixed; that belongs to a content review pass.
 
 - **Status:** open
 
@@ -443,6 +443,20 @@ _A PR that conflicts with `main` never gets CI, so the session waits forever._
 - **Resolution:** Each task is its own block with its **Status** on its own line, and every field is separated by a blank line. Learnings have no stored tally (count the PRs in **Seen in**), a blank line between fields, and new entries go in alphabetical order by slug instead of at the end. Splitting into one file per entry was rejected as heavier than needed.
 
 - **Status:** adopted
+
+### override-syntax-leaked-into-text
+
+_Eleven shipped sentences showed `air.3sg-m` to learners, e.g. "Tha blas math air.3sg-m."_
+
+- **Type:** mistake
+
+- **Seen in:** #89
+
+- **Detail:** An earlier batch's throwaway generator took `word|id` style overrides and wrote the token links correctly, but left the override text in `gd`. The content build only checks token links, not that `gd` matches its tokens, so nothing caught it. It was found while checking coverage counts that looked too high.
+
+- **Resolution:** `tests/unit/content/sentenceText.test.ts` checks that every sentence's `gd` equals its tokens joined, and that no `gd`/`en` contains an item id or person code. The committed `scripts/link-sentences.ts` builds `gd` from the tokens. A schema-level check in `src/content/build.ts` would catch this at `npm run content` time; that belongs to the content pipeline's owner.
+
+- **Status:** resolved
 
 ### rating-needs-no-next-step
 
@@ -606,7 +620,7 @@ _Tartan Dictionary data has an NC-ND upstream and no stated licence._
 
 - **Tally:** 2
 
-- **Seen in:** #36, #80, #87
+- **Seen in:** #36, #80, #87, #89
 
 - **Detail:** Hand-writing token lists for 48 sentences is error-prone. A throwaway script that takes plain Gaelic text, looks each word up in the lexeme and form YAML by surface form, and fails on any word that is missing or ambiguous (for example `air`, `ann`, which are both a lexeme and a 3sg-m form) caught every link problem before `npm run content` ran.
 
@@ -620,7 +634,7 @@ _Content PRs must commit the regenerated `src/content/generated/`._
 
 - **Type:** mistake
 
-- **Seen in:** #29, #80, #87 (regenerated in the same PR, so CI passed first time)
+- **Seen in:** #29, #80, #87, #89 (regenerated in the same PR, so CI passed first time)
 
 - **Detail:** CI runs `npm run content` and fails if `src/content/generated` differs. A data-only PR (W1-I) added tartans without regenerating, so CI went red. That folder is outside a data task's Owns paths.
 
