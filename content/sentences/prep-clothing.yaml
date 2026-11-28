@@ -1,0 +1,3086 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-clothing-001
+  gd: Tha fèileadh agad.
+  en: You have a kilt.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-002
+  gd: Tha aodach ùr againn.
+  en: We have new clothes.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: aodach
+      itemId: lex:aodach
+    - text: ùr
+      itemId: lex:ur-new
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-003
+  gd: Tha fèilidhean againn.
+  en: We have kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-004
+  gd: Tha aodach ùr agaibh.
+  en: You have new clothes.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: aodach
+      itemId: lex:aodach
+    - text: ùr
+      itemId: lex:ur-new
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-005
+  gd: Tha sporan agaibh.
+  en: You have a sporran.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: sporan
+      itemId: lex:sporan
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-006
+  gd: Tha aodach ùr aca.
+  en: They have new clothes.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: aodach
+      itemId: lex:aodach
+    - text: ùr
+      itemId: lex:ur-new
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-007
+  gd: Tha fèilidhean aca.
+  en: They have kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:clothing
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-008
+  gd: Tha fèileadh orm.
+  en: I am wearing a kilt.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-009
+  gd: Tha ad orm.
+  en: I am wearing a hat.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ad
+      itemId: lex:ad
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-010
+  gd: Tha dreasa oirre.
+  en: She is wearing a dress.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-011
+  gd: Tha fèilidhean oirnn.
+  en: We are wearing kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-012
+  gd: Tha geansaidhean oirnn.
+  en: We are wearing jumpers.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-013
+  gd: Tha fèilidhean oirbh.
+  en: You are wearing kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-014
+  gd: Tha adan oirbh.
+  en: You are wearing hats.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: adan
+      itemId: lex:ad
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-015
+  gd: Tha geansaidhean orra.
+  en: They are wearing jumpers.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-air-P
+  tags:
+    - topic:clothing
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-016
+  gd: Is e tàillear a th' annam.
+  en: I am a tailor.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillear
+      itemId: lex:taillear
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-017
+  gd: Is e tàillear math a th' annam.
+  en: I am a good tailor.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillear
+      itemId: lex:taillear
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-018
+  gd: Is e tàillear a th' annad.
+  en: You are a tailor.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillear
+      itemId: lex:taillear
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-019
+  gd: Is e tàillear math a th' annad.
+  en: You are a good tailor.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillear
+      itemId: lex:taillear
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-020
+  gd: Tha pòcaid ann.
+  en: There is a pocket in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: pòcaid
+      itemId: lex:pocaid
+    - text: ann
+      itemId: form:ann.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-021
+  gd: Tha toll ann.
+  en: There is a hole in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: toll
+      itemId: lex:toll
+    - text: ann
+      itemId: form:ann.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-022
+  gd: Tha pòcaid innte.
+  en: There is a pocket in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: pòcaid
+      itemId: lex:pocaid
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-023
+  gd: Tha toll innte.
+  en: There is a hole in it.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: toll
+      itemId: lex:toll
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-024
+  gd: Is e tàillearan a th' annainn.
+  en: We are tailors.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillearan
+      itemId: lex:taillear
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-025
+  gd: Is e tàillearan math a th' annainn.
+  en: We are good tailors.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillearan
+      itemId: lex:taillear
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-026
+  gd: Is e tàillearan a th' annaibh.
+  en: You are tailors.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillearan
+      itemId: lex:taillear
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-027
+  gd: Is e tàillearan math a th' annaibh.
+  en: You are good tailors.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: tàillearan
+      itemId: lex:taillear
+    - text: math
+      itemId: lex:math
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-028
+  gd: Tha pòcaidean annta.
+  en: There are pockets in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: pòcaidean
+      itemId: lex:pocaid
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-029
+  gd: Tha tuill annta.
+  en: There are holes in them.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: tuill
+      itemId: lex:toll
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-ann-P
+  tags:
+    - topic:clothing
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-030
+  gd: Tha an tàillear moiteil asam.
+  en: The tailor is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-031
+  gd: Tha mo theaghlach moiteil asam anns an fhèileadh.
+  en: My family is proud of me in the kilt.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: mo
+      itemId: lex:mo
+    - text: theaghlach
+      itemId: lex:teaghlach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: an
+      itemId: lex:an
+    - text: fhèileadh
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P-ann-art-N
+  tags:
+    - topic:clothing
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-032
+  gd: Tha an tàillear moiteil asad.
+  en: The tailor is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-033
+  gd: Tha do theaghlach moiteil asad anns an fhèileadh.
+  en: Your family is proud of you in the kilt.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: do
+      itemId: lex:do-your
+    - text: theaghlach
+      itemId: lex:teaghlach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: an
+      itemId: lex:an
+    - text: fhèileadh
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P-ann-art-N
+  tags:
+    - topic:clothing
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-034
+  gd: Thug mi an iuchair às.
+  en: I took the key out of it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: iuchair
+      itemId: lex:iuchair
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-035
+  gd: Thug mi an t-airgead às.
+  en: I took the money out of it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-airgead
+      itemId: lex:airgead
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-036
+  gd: Thug mi an iuchair aiste.
+  en: I took the key out of it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: iuchair
+      itemId: lex:iuchair
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-037
+  gd: Thug mi an t-airgead aiste.
+  en: I took the money out of it.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-airgead
+      itemId: lex:airgead
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-038
+  gd: Tha an tàillear moiteil asainn.
+  en: The tailor is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-039
+  gd: Tha ar teaghlach moiteil asainn anns na fèilidhean.
+  en: Our family is proud of us in the kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ar
+      itemId: lex:ar
+    - text: teaghlach
+      itemId: lex:teaghlach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: na
+      itemId: lex:na
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P-ann-art-N
+  tags:
+    - topic:clothing
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-040
+  gd: Tha an tàillear moiteil asaibh.
+  en: The tailor is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-041
+  gd: Tha ur teaghlach moiteil asaibh anns na fèilidhean.
+  en: Your family is proud of you in the kilts.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ur
+      itemId: lex:ur
+    - text: teaghlach
+      itemId: lex:teaghlach
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: na
+      itemId: lex:na
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: tha-X-N-ADJ-as-P-ann-art-N
+  tags:
+    - topic:clothing
+    - prep:as
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-042
+  gd: Thug mi an t-airgead asta.
+  en: I took the money out of them.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: t-airgead
+      itemId: lex:airgead
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-043
+  gd: Thug sinn na h-iuchraichean asta.
+  en: We took the keys out of them.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: na
+      itemId: lex:na
+    - text: h-iuchraichean
+      itemId: lex:iuchair
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-as-P
+  tags:
+    - topic:clothing
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-044
+  gd: Cheannaich i fèileadh bhuam.
+  en: She bought a kilt from me.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: i
+      itemId: lex:i
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-045
+  gd: Fhuair e geansaidh bhuam.
+  en: He got a jumper from me.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: e
+      itemId: lex:e
+    - text: geansaidh
+      itemId: lex:geansaidh
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-046
+  gd: Cheannaich mi fèileadh bhuat.
+  en: I bought a kilt from you.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-047
+  gd: Fhuair mi sgarfa bhuat.
+  en: I got a scarf from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: sgarfa
+      itemId: lex:sgarfa
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-048
+  gd: Cheannaich mi fèileadh bhuaithe.
+  en: I bought a kilt from him.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-049
+  gd: Fhuair mi sporan bhuaithe.
+  en: I got a sporran from him.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: sporan
+      itemId: lex:sporan
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-050
+  gd: Cheannaich mi dreasa bhuaipe.
+  en: I bought a dress from her.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-051
+  gd: Fhuair mi bràiste bhuaipe.
+  en: I got a brooch from her.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: bràiste
+      itemId: lex:braiste
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-052
+  gd: Cheannaich iad aodach bhuainn.
+  en: They bought clothes from us.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: iad
+      itemId: lex:iad
+    - text: aodach
+      itemId: lex:aodach
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-053
+  gd: Fhuair iad fèileadh bhuainn.
+  en: They got a kilt from us.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: iad
+      itemId: lex:iad
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-054
+  gd: Cheannaich sinn aodach bhuaibh.
+  en: We bought clothes from you.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: aodach
+      itemId: lex:aodach
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-055
+  gd: Fhuair sinn sgarfa bhuaibh.
+  en: We got a scarf from you.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: sinn
+      itemId: lex:sinn
+    - text: sgarfa
+      itemId: lex:sgarfa
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-056
+  gd: Cheannaich sinn aodach bhuapa.
+  en: We bought clothes from them.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: aodach
+      itemId: lex:aodach
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-057
+  gd: Fhuair mi sgian-dubh bhuapa.
+  en: I got a sgian dubh from them.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: mi
+      itemId: lex:mi
+    - text: sgian-dubh
+      itemId: lex:sgian-dubh
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-bho-P
+  tags:
+    - topic:clothing
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-058
+  gd: Thug mi dhìom m' ad.
+  en: I took off my hat.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: m'
+      itemId: lex:mo
+    - text: ad
+      itemId: lex:ad
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-059
+  gd: Dh'fhaighnich an tàillear dhìom.
+  en: The tailor asked me.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-060
+  gd: Thoir dhìot do gheansaidh!
+  en: Take off your jumper!
+  altGd: []
+  tokens:
+    - text: Thoir
+      itemId: lex:thoir
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: do
+      itemId: lex:do-your
+    - text: gheansaidh
+      itemId: lex:geansaidh
+    - text: "!"
+      itemId: null
+  pattern: V-de-P-X-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-061
+  gd: Thug e dheth a lèine.
+  en: He took off his shirt.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: a
+      itemId: lex:a
+    - text: lèine
+      itemId: lex:leine
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-a-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-062
+  gd: Thuit putan dheth.
+  en: A button fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: putan
+      itemId: lex:putan
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-063
+  gd: Thug i dhith a dreasa.
+  en: She took off her dress.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: a
+      itemId: lex:a
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-a-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-064
+  gd: Thuit putan dhith.
+  en: A button fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: putan
+      itemId: lex:putan
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-065
+  gd: Thug sinn dhinn ar geansaidhean.
+  en: We took off our jumpers.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: ar
+      itemId: lex:ar
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-066
+  gd: Dh'fhaighnich an tàillear dhinn.
+  en: The tailor asked us.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-067
+  gd: Thug sibh dhibh ur geansaidhean.
+  en: You took off your jumpers.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sibh
+      itemId: lex:sibh
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: ur
+      itemId: lex:ur
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-X-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-068
+  gd: Dh'fhaighnich an tàillear dhibh.
+  en: The tailor asked you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-069
+  gd: Thug iad dhiubh na geansaidhean.
+  en: They took off the jumpers.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: iad
+      itemId: lex:iad
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: na
+      itemId: lex:na
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: .
+      itemId: null
+  pattern: V-X-de-P-art-N
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-070
+  gd: Thuit putanan dhiubh.
+  en: Buttons fell off them.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: putanan
+      itemId: lex:putan
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:clothing
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-071
+  gd: Rinn an tàillear deise dhomh.
+  en: The tailor made me a suit.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: deise
+      itemId: lex:deise
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-072
+  gd: Cheannaich mi fèileadh dhut.
+  en: I bought you a kilt.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-073
+  gd: Rinn an tàillear deise dhut.
+  en: The tailor made you a suit.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: deise
+      itemId: lex:deise
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-074
+  gd: Cheannaich mi sgarfa dha.
+  en: I bought him a scarf.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: sgarfa
+      itemId: lex:sgarfa
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-075
+  gd: Rinn an tàillear fèileadh dha.
+  en: The tailor made him a kilt.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-076
+  gd: Cheannaich mi bràiste dhi.
+  en: I bought her a brooch.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: bràiste
+      itemId: lex:braiste
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-077
+  gd: Rinn an tàillear dreasa dhi.
+  en: The tailor made her a dress.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-078
+  gd: Cheannaich i geansaidhean dhuinn.
+  en: She bought us jumpers.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: i
+      itemId: lex:i
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-079
+  gd: Rinn an tàillear fèilidhean dhuinn.
+  en: The tailor made us kilts.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-080
+  gd: Cheannaich mi sgarfaichean dhuibh.
+  en: I bought you scarves.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: mi
+      itemId: lex:mi
+    - text: sgarfaichean
+      itemId: lex:sgarfa
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-081
+  gd: Rinn an tàillear deiseachan dhuibh.
+  en: The tailor made you suits.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: deiseachan
+      itemId: lex:deise
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-082
+  gd: Cheannaich sinn miotagan dhaibh.
+  en: We bought them gloves.
+  altGd: []
+  tokens:
+    - text: Cheannaich
+      itemId: lex:ceannaich
+    - text: sinn
+      itemId: lex:sinn
+    - text: miotagan
+      itemId: lex:miotag
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-083
+  gd: Rinn an tàillear fèilidhean dhaibh.
+  en: The tailor made them kilts.
+  altGd: []
+  tokens:
+    - text: Rinn
+      itemId: lex:dean
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:clothing
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-084
+  gd: Is leam an sporan seo.
+  en: This sporran is mine.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leam
+      itemId: form:le.1sg
+    - text: an
+      itemId: lex:an
+    - text: sporan
+      itemId: lex:sporan
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-085
+  gd: Is leat an ad seo.
+  en: This hat is yours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leat
+      itemId: form:le.2sg
+    - text: an
+      itemId: lex:an
+    - text: ad
+      itemId: lex:ad
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-086
+  gd: Is toigh leat fèileadh.
+  en: You like a kilt.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-087
+  gd: Is leis am fèileadh seo.
+  en: This kilt is his.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: am
+      itemId: lex:an
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-088
+  gd: Is toigh leis triubhas.
+  en: He likes trews.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: triubhas
+      itemId: lex:triubhas
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-089
+  gd: Is leatha an dreasa seo.
+  en: This dress is hers.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: an
+      itemId: lex:an
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-090
+  gd: Is toigh leatha fasan.
+  en: She likes fashion.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: fasan
+      itemId: lex:fasan
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-091
+  gd: Is leinn an t-aodach seo.
+  en: These clothes are ours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leinn
+      itemId: form:le.1pl
+    - text: an
+      itemId: lex:an
+    - text: t-aodach
+      itemId: lex:aodach
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-092
+  gd: Is toigh leinn fèileadh.
+  en: We like a kilt.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: fèileadh
+      itemId: lex:feileadh
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-093
+  gd: Is leibh na geansaidhean seo.
+  en: These jumpers are yours.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leibh
+      itemId: form:le.2pl
+    - text: na
+      itemId: lex:na
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-094
+  gd: Is toigh leibh tartan.
+  en: You like tartan.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: tartan
+      itemId: lex:tartan
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-095
+  gd: Is leotha na fèilidhean seo.
+  en: These kilts are theirs.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: leotha
+      itemId: form:le.3pl
+    - text: na
+      itemId: lex:na
+    - text: fèilidhean
+      itemId: lex:feileadh
+    - text: seo
+      itemId: lex:seo
+    - text: .
+      itemId: null
+  pattern: is-le-P-art-N-X
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-096
+  gd: Is toigh leotha fasan.
+  en: They like fashion.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: fasan
+      itemId: lex:fasan
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:clothing
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-097
+  gd: Chuir mi crios umam.
+  en: I put a belt on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: mi
+      itemId: lex:mi
+    - text: crios
+      itemId: lex:crios
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-098
+  gd: Chuir mi geansaidh umam.
+  en: I put on a jumper.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: mi
+      itemId: lex:mi
+    - text: geansaidh
+      itemId: lex:geansaidh
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-099
+  gd: Cuir sgarfa umad!
+  en: Put a scarf on!
+  altGd: []
+  tokens:
+    - text: Cuir
+      itemId: lex:cuir
+    - text: sgarfa
+      itemId: lex:sgarfa
+    - text: umad
+      itemId: form:mu.2sg
+    - text: "!"
+      itemId: null
+  pattern: V-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-100
+  gd: Chuir thu geansaidh umad.
+  en: You put on a jumper.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: thu
+      itemId: lex:thu
+    - text: geansaidh
+      itemId: lex:geansaidh
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-101
+  gd: Chuir e crios uime.
+  en: He put a belt on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: e
+      itemId: lex:e
+    - text: crios
+      itemId: lex:crios
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-102
+  gd: Chuir e geansaidh uime.
+  en: He put on a jumper.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: e
+      itemId: lex:e
+    - text: geansaidh
+      itemId: lex:geansaidh
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-103
+  gd: Chuir i sgarfa uimpe.
+  en: She put a scarf on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: i
+      itemId: lex:i
+    - text: sgarfa
+      itemId: lex:sgarfa
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-104
+  gd: Chuir i dreasa uimpe.
+  en: She put on a dress.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: i
+      itemId: lex:i
+    - text: dreasa
+      itemId: lex:dreasa
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-105
+  gd: Chuir sinn sgarfaichean umainn.
+  en: We put scarves on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: sinn
+      itemId: lex:sinn
+    - text: sgarfaichean
+      itemId: lex:sgarfa
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-106
+  gd: Chuir sinn geansaidhean umainn.
+  en: We put on jumpers.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: sinn
+      itemId: lex:sinn
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-107
+  gd: Chuir sibh sgarfaichean umaibh.
+  en: You put scarves on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: sibh
+      itemId: lex:sibh
+    - text: sgarfaichean
+      itemId: lex:sgarfa
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-108
+  gd: Chuir sibh geansaidhean umaibh.
+  en: You put on jumpers.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: sibh
+      itemId: lex:sibh
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-109
+  gd: Chuir iad criosan umpa.
+  en: They put belts on.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: iad
+      itemId: lex:iad
+    - text: criosan
+      itemId: lex:crios
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-110
+  gd: Chuir iad geansaidhean umpa.
+  en: They put on jumpers.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: iad
+      itemId: lex:iad
+    - text: geansaidhean
+      itemId: lex:geansaidh
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-mu-P
+  tags:
+    - topic:clothing
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-111
+  gd: Bhruidhinn an tàillear rium.
+  en: The tailor spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-112
+  gd: Bha an tàillear laghach rium.
+  en: The tailor was nice to me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-113
+  gd: Bhruidhinn an tàillear riut.
+  en: The tailor spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-114
+  gd: Bha an tàillear laghach riut.
+  en: The tailor was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-115
+  gd: Bhruidhinn an tàillear ris.
+  en: The tailor spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-116
+  gd: Bha an tàillear laghach ris.
+  en: The tailor was nice to him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-117
+  gd: Bhruidhinn an tàillear rithe.
+  en: The tailor spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-118
+  gd: Bha an tàillear laghach rithe.
+  en: The tailor was nice to her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-119
+  gd: Bhruidhinn an tàillear ruinn.
+  en: The tailor spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-120
+  gd: Bha an tàillear laghach ruinn.
+  en: The tailor was nice to us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-121
+  gd: Bhruidhinn an tàillear ribh.
+  en: The tailor spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-122
+  gd: Bha an tàillear laghach ribh.
+  en: The tailor was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-123
+  gd: Bhruidhinn an tàillear riutha.
+  en: The tailor spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-clothing-124
+  gd: Bha an tàillear laghach riutha.
+  en: The tailor was nice to them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: tàillear
+      itemId: lex:taillear
+    - text: laghach
+      itemId: lex:laghach
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:clothing
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
