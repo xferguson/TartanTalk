@@ -46,6 +46,15 @@ Files: `content/sentences/love.yaml` (24) and `content/sentences/languages.yaml`
 - **Translations** are natural English, so `Tha Gàidhlig agam` is "I speak Gaelic" rather than the literal "I have Gaelic".
 - **Review needed:** W3-B or a Gaelic speaker should check every sentence for grammar and naturalness and set `verified` or `flagged`. Likely queries: `Tha Albais agaibh` (formal or plural), `Tha thu gràdhach` and `Tha an cù snog`.
 
+### Preposition coverage (`content/sentences/prep-*.yaml`, W-PREP-COVERAGE)
+Added so that every pronominal preposition form has at least 2 sentences on every topic. A scarf that picks a topic and a preposition teaches all 7 forms; without on-topic sentences most forms were only ever shown as bare words. `npm run coverage` prints the topic × form counts and the shortfall.
+
+- **Same honesty rules as above:** AI drafts built only from existing vocabulary, `review: generated`, no corpus copied. Off-topic sentences are never used to fill a gap.
+- **Linking:** drafts are written as `gd | en` lines and linked by `npm run link-sentences -- <draft>` (`scripts/link-sentences.ts`). It links each word by its existing use in other sentences, then by the lexicon, then with lenition and t-/h-/n- prefixes removed, and stops on any word it cannot link or could link two ways. Plurals and verbal nouns link to their lemma (`oileanaich` → `oileanach`, `iarraidh` → `iarr`), as elsewhere in the content.
+- **Constructions used per preposition:** `aig` possession and language ability; `air` feelings (`Tha bròn orra`), names (`Dè an t-ainm a th' oirre?`) and `cuir ceist air`; `ann` in `Is e … a th' annam`; `à` in `moiteil à` and `ionnsaich … à`; `bho` with `faigh`, `ionnsaich` and `falbh`; `de` in `sgìth de`, `fealla-dhà de` and `faighnich de`; `do` with `thoir`, `sgrìobh`, `mìnich` and `eadar-theangaich`; `le` in `is toigh / is fuath le` and `toilichte le`; `mu` in `tha dragh / iomagain air … mu` (worried about); `ri` with `bruidhinn`, `èist`, `laghach` and `coibhneil`.
+- **Likely review queries:** `mu` forms after `dragh` / `iomagain` (`Tha dragh orm umad`; some speakers prefer `mu do dheidhinn`), `Tha beagan dhith agam` ("a little of it", of Gaelic), and the plural `Dè na h-ainmean a th' oirbh?`.
+- **Waves so far:** love and feelings, talking about languages.
+
 ## Frequency ranks (`freqRank`)
 Source: the **Scottish Gaelic Universal Dependencies treebank** (UD_Scottish_Gaelic-ARCOSG), from the Annotated Reference Corpus of Scottish Gaelic (Lamb *et al.* 2016). Licence: **CC BY-SA 4.0**, the same as this content. Files: `gd_arcosg-ud-{train,dev,test}.conllu` from https://github.com/UniversalDependencies/UD_Scottish_Gaelic-ARCOSG (fetched through `raw.githubusercontent.com`).
 

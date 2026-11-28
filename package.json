@@ -13,7 +13,9 @@
     "test": "vitest run",
     "e2e": "playwright test --trace off",
     "icons": "node scripts/render-icons.mjs",
-    "content": "tsx scripts/build-content.ts"
+    "content": "tsx scripts/build-content.ts",
+    "coverage": "tsx scripts/sentence-coverage.ts",
+    "link-sentences": "tsx scripts/link-sentences.ts"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
