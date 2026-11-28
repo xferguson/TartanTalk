@@ -1,0 +1,3445 @@
+# Sentences giving every preposition form examples in every topic (W-PREP-COVERAGE).
+# AI-generated (review: generated), built only from Tartan Talk vocabulary with scripts/link-sentences.ts.
+# Licence: CC BY-SA 4.0
+
+- id: sent:prep-wild-animals-birds-001
+  gd: Tha ite agam.
+  en: I have a feather.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ite
+      itemId: lex:ite
+    - text: agam
+      itemId: form:aig.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-002
+  gd: Tha nead agam anns a' ghàrradh.
+  en: I have a nest in the garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: agam
+      itemId: form:aig.1sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-003
+  gd: Tha ite agad.
+  en: You have a feather.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ite
+      itemId: lex:ite
+    - text: agad
+      itemId: form:aig.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-004
+  gd: Tha nead agad anns a' ghàrradh.
+  en: You have a nest in the garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: agad
+      itemId: form:aig.2sg
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-005
+  gd: Tha nead aige.
+  en: It has a nest.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-006
+  gd: Tha gob mòr aige.
+  en: It has a big beak.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gob
+      itemId: lex:gob
+    - text: mòr
+      itemId: lex:mor
+    - text: aige
+      itemId: form:aig.3sg-m
+    - text: .
+      itemId: null
+  pattern: tha-N-ADJ-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-007
+  gd: Tha nead aice.
+  en: It has a nest.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-008
+  gd: Tha sgiathan aice.
+  en: It has wings.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: sgiathan
+      itemId: lex:sgiath
+    - text: aice
+      itemId: form:aig.3sg-f
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-009
+  gd: Tha ite againn.
+  en: We have a feather.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ite
+      itemId: lex:ite
+    - text: againn
+      itemId: form:aig.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-010
+  gd: Tha nead againn anns a' ghàrradh.
+  en: We have a nest in the garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: againn
+      itemId: form:aig.1pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-011
+  gd: Tha ite agaibh.
+  en: You have a feather.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: ite
+      itemId: lex:ite
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-012
+  gd: Tha nead agaibh anns a' ghàrradh.
+  en: You have a nest in the garden.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: agaibh
+      itemId: form:aig.2pl
+    - text: anns
+      itemId: lex:ann
+    - text: a'
+      itemId: lex:an
+    - text: ghàrradh
+      itemId: lex:garradh
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P-ann-art-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-013
+  gd: Tha nead aca.
+  en: They have a nest.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: nead
+      itemId: lex:nead
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-014
+  gd: Tha toll aca.
+  en: They have a burrow.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: toll
+      itemId: lex:toll
+    - text: aca
+      itemId: form:aig.3pl
+    - text: .
+      itemId: null
+  pattern: tha-N-aig-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:aig
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-015
+  gd: Chuir am madadh-allaidh eagal orm.
+  en: The wolf frightened me.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: am
+      itemId: lex:an
+    - text: madadh-allaidh
+      itemId: lex:madadh-allaidh
+    - text: eagal
+      itemId: lex:eagal
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-016
+  gd: Thuit ite orm.
+  en: A feather fell on me.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: orm
+      itemId: form:air.1sg
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-017
+  gd: Chuir an sionnach eagal ort.
+  en: The fox frightened you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: eagal
+      itemId: lex:eagal
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-018
+  gd: Thuit ite ort.
+  en: A feather fell on you.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: ort
+      itemId: form:air.2sg
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-019
+  gd: Chuir an nathair eagal air.
+  en: The adder frightened him.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: nathair
+      itemId: lex:nathair
+    - text: eagal
+      itemId: lex:eagal
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-020
+  gd: Thuit ite air.
+  en: A feather fell on him.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: air
+      itemId: form:air.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-021
+  gd: Chuir an sionnach eagal oirre.
+  en: The fox frightened her.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-022
+  gd: Thuit ite oirre.
+  en: A feather fell on her.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: oirre
+      itemId: form:air.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-023
+  gd: Chuir am madadh-allaidh eagal oirnn.
+  en: The wolf frightened us.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: am
+      itemId: lex:an
+    - text: madadh-allaidh
+      itemId: lex:madadh-allaidh
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-024
+  gd: Thuit itean oirnn.
+  en: Feathers fell on us.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: itean
+      itemId: lex:ite
+    - text: oirnn
+      itemId: form:air.1pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-025
+  gd: Chuir an nathair eagal oirbh.
+  en: The adder frightened you.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: nathair
+      itemId: lex:nathair
+    - text: eagal
+      itemId: lex:eagal
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-026
+  gd: Thuit itean oirbh.
+  en: Feathers fell on you.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: itean
+      itemId: lex:ite
+    - text: oirbh
+      itemId: form:air.2pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-027
+  gd: Chuir an sionnach eagal orra.
+  en: The fox frightened them.
+  altGd: []
+  tokens:
+    - text: Chuir
+      itemId: lex:cuir
+    - text: an
+      itemId: lex:an
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: eagal
+      itemId: lex:eagal
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-028
+  gd: Thuit itean orra.
+  en: Feathers fell on them.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: itean
+      itemId: lex:ite
+    - text: orra
+      itemId: form:air.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-air-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-029
+  gd: Is e sealgair a th' annam.
+  en: I am a hunter.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-030
+  gd: Tha gràdh do fhiadh-bheatha annam.
+  en: There is a love of wildlife in me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: fhiadh-bheatha
+      itemId: lex:fiadh-bheatha
+    - text: annam
+      itemId: form:ann.1sg
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-031
+  gd: Is e sealgair a th' annad.
+  en: You are a hunter.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-032
+  gd: Tha gràdh do fhiadh-bheatha annad.
+  en: There is a love of wildlife in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: fhiadh-bheatha
+      itemId: lex:fiadh-bheatha
+    - text: annad
+      itemId: form:ann.2sg
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-033
+  gd: Is e iolaire mhòr a th' innte.
+  en: It is a big eagle.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: iolaire
+      itemId: lex:iolaire
+    - text: mhòr
+      itemId: lex:mor
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-ADJ-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-034
+  gd: Is e comhachag a th' innte.
+  en: It is an owl.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: comhachag
+      itemId: lex:comhachag
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: innte
+      itemId: form:ann.3sg-f
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-035
+  gd: Is e sealgairean a th' annainn.
+  en: We are hunters.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sealgairean
+      itemId: lex:sealgair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-036
+  gd: Tha gràdh do fhiadh-bheatha annainn.
+  en: There is a love of wildlife in us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: fhiadh-bheatha
+      itemId: lex:fiadh-bheatha
+    - text: annainn
+      itemId: form:ann.1pl
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-037
+  gd: Is e sealgairean a th' annaibh.
+  en: You are hunters.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: sealgairean
+      itemId: lex:sealgair
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-038
+  gd: Tha gràdh do fhiadh-bheatha annaibh.
+  en: There is a love of wildlife in you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: gràdh
+      itemId: lex:gradh
+    - text: do
+      itemId: lex:do
+    - text: fhiadh-bheatha
+      itemId: lex:fiadh-bheatha
+    - text: annaibh
+      itemId: form:ann.2pl
+    - text: .
+      itemId: null
+  pattern: tha-N-do-N-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-039
+  gd: Is e fèidh a th' annta.
+  en: They are deer.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: fèidh
+      itemId: lex:fiadh
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-040
+  gd: Is e ròin a th' annta.
+  en: They are seals.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: e
+      itemId: lex:e
+    - text: ròin
+      itemId: lex:ron
+    - text: a
+      itemId: lex:a
+    - text: th'
+      itemId: lex:tha
+    - text: annta
+      itemId: form:ann.3pl
+    - text: .
+      itemId: null
+  pattern: is-X-N-a-tha-ann-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ann
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-041
+  gd: Tha an sealgair moiteil asam.
+  en: The hunter is proud of me.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-042
+  gd: Fhuair an sealgair tlachd asam.
+  en: The hunter enjoyed my company.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: asam
+      itemId: form:as.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-043
+  gd: Tha an sealgair moiteil asad.
+  en: The hunter is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-044
+  gd: Fhuair an sealgair tlachd asad.
+  en: The hunter enjoyed your company.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: asad
+      itemId: form:as.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-045
+  gd: Thàinig sionnach às.
+  en: A fox came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-046
+  gd: Dh'itealaich eun às.
+  en: A bird flew out of it.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: eun
+      itemId: lex:eun
+    - text: às
+      itemId: form:as.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-047
+  gd: Thàinig seillean aiste.
+  en: A bee came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: seillean
+      itemId: lex:seillean
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-048
+  gd: Thàinig damhan-allaidh aiste.
+  en: A spider came out of it.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: aiste
+      itemId: form:as.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-049
+  gd: Tha an sealgair moiteil asainn.
+  en: The hunter is proud of us.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-050
+  gd: Fhuair an sealgair tlachd asainn.
+  en: The hunter enjoyed our company.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: asainn
+      itemId: form:as.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-051
+  gd: Tha an sealgair moiteil asaibh.
+  en: The hunter is proud of you.
+  altGd: []
+  tokens:
+    - text: Tha
+      itemId: lex:tha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: moiteil
+      itemId: lex:moiteil
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: tha-art-N-ADJ-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-052
+  gd: Fhuair an sealgair tlachd asaibh.
+  en: The hunter enjoyed your company.
+  altGd: []
+  tokens:
+    - text: Fhuair
+      itemId: lex:faigh
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: tlachd
+      itemId: lex:tlachd
+    - text: asaibh
+      itemId: form:as.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-053
+  gd: Dh'itealaich eòin asta.
+  en: Birds flew out of them.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: eòin
+      itemId: lex:eun
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-054
+  gd: Thàinig coineanaich asta.
+  en: Rabbits came out of them.
+  altGd: []
+  tokens:
+    - text: Thàinig
+      itemId: lex:thig
+    - text: coineanaich
+      itemId: lex:coineanach
+    - text: asta
+      itemId: form:as.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-as-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:as
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-055
+  gd: Dh'fhalbh am fiadh bhuam.
+  en: The deer went away from me.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: am
+      itemId: lex:an
+    - text: fiadh
+      itemId: lex:fiadh
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-056
+  gd: Dh'itealaich an t-eun bhuam.
+  en: The bird flew away from me.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: an
+      itemId: lex:an
+    - text: t-eun
+      itemId: lex:eun
+    - text: bhuam
+      itemId: form:bho.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-057
+  gd: Dh'fhalbh am fiadh bhuat.
+  en: The deer went away from you.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: am
+      itemId: lex:an
+    - text: fiadh
+      itemId: lex:fiadh
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-058
+  gd: Dh'itealaich an t-eun bhuat.
+  en: The bird flew away from you.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: an
+      itemId: lex:an
+    - text: t-eun
+      itemId: lex:eun
+    - text: bhuat
+      itemId: form:bho.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-059
+  gd: Dh'fhalbh an sionnach bhuaithe.
+  en: The fox went away from him.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: an
+      itemId: lex:an
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-060
+  gd: Dh'itealaich an t-eun bhuaithe.
+  en: The bird flew away from him.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: an
+      itemId: lex:an
+    - text: t-eun
+      itemId: lex:eun
+    - text: bhuaithe
+      itemId: form:bho.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-061
+  gd: Dh'fhalbh am fiadh bhuaipe.
+  en: The deer went away from her.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: am
+      itemId: lex:an
+    - text: fiadh
+      itemId: lex:fiadh
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-062
+  gd: Dh'itealaich an t-eun bhuaipe.
+  en: The bird flew away from her.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: an
+      itemId: lex:an
+    - text: t-eun
+      itemId: lex:eun
+    - text: bhuaipe
+      itemId: form:bho.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-063
+  gd: Dh'fhalbh am fiadh bhuainn.
+  en: The deer went away from us.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: am
+      itemId: lex:an
+    - text: fiadh
+      itemId: lex:fiadh
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-064
+  gd: Dh'itealaich na h-eòin bhuainn.
+  en: The birds flew away from us.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: na
+      itemId: lex:na
+    - text: h-eòin
+      itemId: lex:eun
+    - text: bhuainn
+      itemId: form:bho.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-065
+  gd: Dh'fhalbh an sionnach bhuaibh.
+  en: The fox went away from you.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: an
+      itemId: lex:an
+    - text: sionnach
+      itemId: lex:sionnach
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-066
+  gd: Dh'itealaich an t-eun bhuaibh.
+  en: The bird flew away from you.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: an
+      itemId: lex:an
+    - text: t-eun
+      itemId: lex:eun
+    - text: bhuaibh
+      itemId: form:bho.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-067
+  gd: Dh'fhalbh am fiadh bhuapa.
+  en: The deer went away from them.
+  altGd: []
+  tokens:
+    - text: Dh'fhalbh
+      itemId: lex:falbh
+    - text: am
+      itemId: lex:an
+    - text: fiadh
+      itemId: lex:fiadh
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-068
+  gd: Dh'itealaich na h-eòin bhuapa.
+  en: The birds flew away from them.
+  altGd: []
+  tokens:
+    - text: Dh'itealaich
+      itemId: lex:itealaich
+    - text: na
+      itemId: lex:na
+    - text: h-eòin
+      itemId: lex:eun
+    - text: bhuapa
+      itemId: form:bho.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-bho-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:bho
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-069
+  gd: Thug mi an damhan-allaidh dhìom.
+  en: I took the spider off me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-070
+  gd: Thug mi an seillean dhìom.
+  en: I took the bee off me.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: an
+      itemId: lex:an
+    - text: seillean
+      itemId: lex:seillean
+    - text: dhìom
+      itemId: form:de.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-071
+  gd: Thoir an damhan-allaidh dhìot!
+  en: Take the spider off you!
+  altGd: []
+  tokens:
+    - text: Thoir
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: "!"
+      itemId: null
+  pattern: V-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-072
+  gd: Thug i an seillean dhìot.
+  en: She took the bee off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: seillean
+      itemId: lex:seillean
+    - text: dhìot
+      itemId: form:de.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-073
+  gd: Thuit ite dheth.
+  en: A feather fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-074
+  gd: Thug e an damhan-allaidh dheth.
+  en: He took the spider off him.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: e
+      itemId: lex:e
+    - text: an
+      itemId: lex:an
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: dheth
+      itemId: form:de.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-075
+  gd: Thuit ite dhith.
+  en: A feather fell off it.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: ite
+      itemId: lex:ite
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-076
+  gd: Thug i an seillean dhith.
+  en: She took the bee off her.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: an
+      itemId: lex:an
+    - text: seillean
+      itemId: lex:seillean
+    - text: dhith
+      itemId: form:de.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-077
+  gd: Thug sinn na seilleanan dhinn.
+  en: We took the bees off us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: na
+      itemId: lex:na
+    - text: seilleanan
+      itemId: lex:seillean
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-078
+  gd: Thug sinn an damhan-allaidh dhinn.
+  en: We took the spider off us.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sinn
+      itemId: lex:sinn
+    - text: an
+      itemId: lex:an
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: dhinn
+      itemId: form:de.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-079
+  gd: Thug sibh an damhan-allaidh dhibh.
+  en: You took the spider off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sibh
+      itemId: lex:sibh
+    - text: an
+      itemId: lex:an
+    - text: damhan-allaidh
+      itemId: lex:damhan-allaidh
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-080
+  gd: Thug sibh na seilleanan dhibh.
+  en: You took the bees off you.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: sibh
+      itemId: lex:sibh
+    - text: na
+      itemId: lex:na
+    - text: seilleanan
+      itemId: lex:seillean
+    - text: dhibh
+      itemId: form:de.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-art-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-081
+  gd: Chunnaic mi cuid dhiubh.
+  en: I saw some of them.
+  altGd: []
+  tokens:
+    - text: Chunnaic
+      itemId: lex:faic
+    - text: mi
+      itemId: lex:mi
+    - text: cuid
+      itemId: lex:cuid
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-082
+  gd: Thuit itean dhiubh.
+  en: Feathers fell off them.
+  altGd: []
+  tokens:
+    - text: Thuit
+      itemId: lex:tuit
+    - text: itean
+      itemId: lex:ite
+    - text: dhiubh
+      itemId: form:de.3pl
+    - text: .
+      itemId: null
+  pattern: V-N-de-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:de
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-083
+  gd: Thug an sealgair ite dhomh.
+  en: The hunter gave me a feather.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: ite
+      itemId: lex:ite
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-084
+  gd: Thug i cnòthan dhomh.
+  en: She gave me nuts.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: cnòthan
+      itemId: lex:cno
+    - text: dhomh
+      itemId: form:do.1sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-085
+  gd: Thug mi ite dhut.
+  en: I gave you a feather.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: ite
+      itemId: lex:ite
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-086
+  gd: Thug an sealgair cnòthan dhut.
+  en: The hunter gave you nuts.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: cnòthan
+      itemId: lex:cno
+    - text: dhut
+      itemId: form:do.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-087
+  gd: Thug mi biadh dha.
+  en: I gave it food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: biadh
+      itemId: lex:biadh
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-088
+  gd: Thug a' chlann biadh dha.
+  en: The children gave it food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: chlann
+      itemId: lex:clann
+    - text: biadh
+      itemId: lex:biadh
+    - text: dha
+      itemId: form:do.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-089
+  gd: Thug a' chlann cnòthan dhi.
+  en: The children gave it nuts.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: chlann
+      itemId: lex:clann
+    - text: cnòthan
+      itemId: lex:cno
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-090
+  gd: Thug mi biadh dhi.
+  en: I gave it food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: biadh
+      itemId: lex:biadh
+    - text: dhi
+      itemId: form:do.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-091
+  gd: Thug an sealgair ite dhuinn.
+  en: The hunter gave us a feather.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: ite
+      itemId: lex:ite
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-092
+  gd: Thug i biadh dhuinn.
+  en: She gave us food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: i
+      itemId: lex:i
+    - text: biadh
+      itemId: lex:biadh
+    - text: dhuinn
+      itemId: form:do.1pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-093
+  gd: Thug mi ite dhuibh.
+  en: I gave you a feather.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: mi
+      itemId: lex:mi
+    - text: ite
+      itemId: lex:ite
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-X-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-094
+  gd: Thug an sealgair biadh dhuibh.
+  en: The hunter gave you food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: biadh
+      itemId: lex:biadh
+    - text: dhuibh
+      itemId: form:do.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-095
+  gd: Thug an sealgair biadh dhaibh.
+  en: The hunter gave them food.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: biadh
+      itemId: lex:biadh
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-096
+  gd: Thug a' chlann cnòthan dhaibh.
+  en: The children gave them nuts.
+  altGd: []
+  tokens:
+    - text: Thug
+      itemId: lex:thoir
+    - text: a'
+      itemId: lex:an
+    - text: chlann
+      itemId: lex:clann
+    - text: cnòthan
+      itemId: lex:cno
+    - text: dhaibh
+      itemId: form:do.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-N-do-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:do
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-097
+  gd: Is toigh leam eòin.
+  en: I like birds.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leam
+      itemId: form:le.1sg
+    - text: eòin
+      itemId: lex:eun
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-098
+  gd: Is fuath leam meanbh-chuileagan.
+  en: I hate midges.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leam
+      itemId: form:le.1sg
+    - text: meanbh-chuileagan
+      itemId: lex:meanbh-chuileag
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-099
+  gd: Is toigh leat dòbhrain.
+  en: You like otters.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leat
+      itemId: form:le.2sg
+    - text: dòbhrain
+      itemId: lex:dobhran
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-100
+  gd: Is fuath leat nathraichean.
+  en: You hate snakes.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leat
+      itemId: form:le.2sg
+    - text: nathraichean
+      itemId: lex:nathair
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-101
+  gd: Is toigh leis iolairean.
+  en: He likes eagles.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: iolairean
+      itemId: lex:iolaire
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-102
+  gd: Is fuath leis speachan.
+  en: He hates wasps.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leis
+      itemId: form:le.3sg-m
+    - text: speachan
+      itemId: lex:speach
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-103
+  gd: Is toigh leatha feòragan.
+  en: She likes squirrels.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: feòragan
+      itemId: lex:feorag
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-104
+  gd: Is fuath leatha damhain-allaidh.
+  en: She hates spiders.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leatha
+      itemId: form:le.3sg-f
+    - text: damhain-allaidh
+      itemId: lex:damhan-allaidh
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-105
+  gd: Is toigh leinn fèidh.
+  en: We like deer.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leinn
+      itemId: form:le.1pl
+    - text: fèidh
+      itemId: lex:fiadh
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-106
+  gd: Is fuath leinn radain.
+  en: We hate rats.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leinn
+      itemId: form:le.1pl
+    - text: radain
+      itemId: lex:radan
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-107
+  gd: Is toigh leibh ròin.
+  en: You like seals.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leibh
+      itemId: form:le.2pl
+    - text: ròin
+      itemId: lex:ron
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-108
+  gd: Is fuath leibh cuileagan.
+  en: You hate flies.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leibh
+      itemId: form:le.2pl
+    - text: cuileagan
+      itemId: lex:cuileag
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-109
+  gd: Is toigh leotha comhachagan.
+  en: They like owls.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: toigh
+      itemId: lex:toigh
+    - text: leotha
+      itemId: form:le.3pl
+    - text: comhachagan
+      itemId: lex:comhachag
+    - text: .
+      itemId: null
+  pattern: is-ADJ-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-110
+  gd: Is fuath leotha seangain.
+  en: They hate ants.
+  altGd: []
+  tokens:
+    - text: Is
+      itemId: lex:is
+    - text: fuath
+      itemId: lex:fuath
+    - text: leotha
+      itemId: form:le.3pl
+    - text: seangain
+      itemId: lex:seangan
+    - text: .
+      itemId: null
+  pattern: is-N-le-P-N
+  tags:
+    - topic:wild-animals-birds
+    - prep:le
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-111
+  gd: Bha dragh air an t-sealgair umam.
+  en: The hunter was worried about me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-112
+  gd: Dh'fhaighnich an sealgair umam.
+  en: The hunter asked after me.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: umam
+      itemId: form:mu.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-113
+  gd: Bha dragh air an t-sealgair umad.
+  en: The hunter was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-114
+  gd: Dh'fhaighnich an sealgair umad.
+  en: The hunter asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: umad
+      itemId: form:mu.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-115
+  gd: Bha dragh air an t-sealgair uime.
+  en: The hunter was worried about him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-116
+  gd: Dh'fhaighnich an sealgair uime.
+  en: The hunter asked after him.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: uime
+      itemId: form:mu.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-117
+  gd: Bha dragh air an t-sealgair uimpe.
+  en: The hunter was worried about her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-118
+  gd: Dh'fhaighnich an sealgair uimpe.
+  en: The hunter asked after her.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: uimpe
+      itemId: form:mu.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-119
+  gd: Bha dragh air an t-sealgair umainn.
+  en: The hunter was worried about us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-120
+  gd: Dh'fhaighnich an sealgair umainn.
+  en: The hunter asked after us.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: umainn
+      itemId: form:mu.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-121
+  gd: Bha dragh air an t-sealgair umaibh.
+  en: The hunter was worried about you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-122
+  gd: Dh'fhaighnich an sealgair umaibh.
+  en: The hunter asked after you.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: umaibh
+      itemId: form:mu.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-123
+  gd: Bha dragh air an t-sealgair umpa.
+  en: The hunter was worried about them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: dragh
+      itemId: lex:dragh
+    - text: air
+      itemId: lex:air
+    - text: an
+      itemId: lex:an
+    - text: t-sealgair
+      itemId: lex:sealgair
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: bha-N-air-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:air
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-124
+  gd: Dh'fhaighnich an sealgair umpa.
+  en: The hunter asked after them.
+  altGd: []
+  tokens:
+    - text: Dh'fhaighnich
+      itemId: lex:faighnich
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: umpa
+      itemId: form:mu.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-mu-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:mu
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-125
+  gd: Bhruidhinn an sealgair rium.
+  en: The hunter spoke to me.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-126
+  gd: Bha an sealgair laghach rium.
+  en: The hunter was nice to me.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: rium
+      itemId: form:ri.1sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-127
+  gd: Bhruidhinn an sealgair riut.
+  en: The hunter spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-128
+  gd: Bha an sealgair laghach riut.
+  en: The hunter was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: riut
+      itemId: form:ri.2sg
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-129
+  gd: Bhruidhinn an sealgair ris.
+  en: The hunter spoke to him.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-130
+  gd: Bha an sealgair laghach ris.
+  en: The hunter was nice to him.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: ris
+      itemId: form:ri.3sg-m
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-131
+  gd: Bhruidhinn an sealgair rithe.
+  en: The hunter spoke to her.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-132
+  gd: Bha an sealgair laghach rithe.
+  en: The hunter was nice to her.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: rithe
+      itemId: form:ri.3sg-f
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-133
+  gd: Bhruidhinn an sealgair ruinn.
+  en: The hunter spoke to us.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-134
+  gd: Bha an sealgair laghach ruinn.
+  en: The hunter was nice to us.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: ruinn
+      itemId: form:ri.1pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-135
+  gd: Bhruidhinn an sealgair ribh.
+  en: The hunter spoke to you.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-136
+  gd: Bha an sealgair laghach ribh.
+  en: The hunter was nice to you.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: ribh
+      itemId: form:ri.2pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-137
+  gd: Bhruidhinn an sealgair riutha.
+  en: The hunter spoke to them.
+  altGd: []
+  tokens:
+    - text: Bhruidhinn
+      itemId: lex:bruidhinn
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: V-art-N-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
+- id: sent:prep-wild-animals-birds-138
+  gd: Bha an sealgair laghach riutha.
+  en: The hunter was nice to them.
+  altGd: []
+  tokens:
+    - text: Bha
+      itemId: lex:bha
+    - text: an
+      itemId: lex:an
+    - text: sealgair
+      itemId: lex:sealgair
+    - text: laghach
+      itemId: lex:laghach
+    - text: riutha
+      itemId: form:ri.3pl
+    - text: .
+      itemId: null
+  pattern: bha-art-N-ADJ-ri-P
+  tags:
+    - topic:wild-animals-birds
+    - prep:ri
+  isIdiom: false
+  source:
+    ref: AI draft, hand-built from Tartan Talk vocabulary to give every preposition form sentences in every topic (W-PREP-COVERAGE; see SOURCES.md#sentences)
+    licence: CC BY-SA 4.0
+  review: generated
