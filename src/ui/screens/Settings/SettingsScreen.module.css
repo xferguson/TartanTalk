@@ -29,3 +29,22 @@
 .option small {
   color: var(--muted);
 }
+.devNote {
+  margin: 0;
+}
+.devButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.devButton {
+  min-height: var(--tap);
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1.5px solid var(--heather);
+  background: transparent;
+  color: var(--heather);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
